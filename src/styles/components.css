@@ -337,6 +337,23 @@
   background: var(--ink-raised);
 }
 
+.search-field {
+  position: relative;
+}
+
+.search-field input {
+  padding-right: 34px;
+}
+
+.search-field svg {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  color: var(--faint);
+  pointer-events: none;
+}
+
 .field-hint {
   font-size: var(--t-xs);
   color: var(--faint);

@@ -54,7 +54,7 @@ export default function Explore() {
       <div className="toolbar">
         <div className="field">
           <label htmlFor="explore-q">{t.explore.searchLabel}</label>
-          <div style={{ position: 'relative' }}>
+          <div className="search-field">
             <input
               id="explore-q"
               type="search"
@@ -62,7 +62,7 @@ export default function Explore() {
               onChange={(event) => update('q', event.target.value)}
               placeholder={t.common.searchPlaceholder}
             />
-            <Search size={15} aria-hidden="true" style={{ position: 'absolute', right: 0, top: 16, color: 'var(--faint)' }} />
+            <Search size={15} aria-hidden="true" />
           </div>
         </div>
 
