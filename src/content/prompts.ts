@@ -18,7 +18,7 @@ export const writingPrompts: LocalizedText[] = [
     fr: 'Décrivez une petite décision qui a changé plus de choses qu’une grande. À quel moment l’avez-vous compris ?',
   },
   {
-    pt: 'Escreva sobre uma frase que ouviu e ficou. Sem citar quem a disse, registe o que ela mudou no seu modo de olhar.',
+    pt: 'Escreva sobre uma frase que ouviu e ficou. Sem citar quem a disse, registre o que ela mudou no seu modo de olhar.',
     fr: 'Écrivez à propos d’une phrase que vous avez entendue et qui est restée. Sans citer son auteur, notez ce qu’elle a changé dans votre manière de regarder.',
   },
   {
@@ -137,7 +137,7 @@ export const dailyQuestions: LocalizedText[] = [
     fr: 'Quelle odeur vous a renvoyé vers un autre lieu ?',
   },
   {
-    pt: 'Quando decidiu parar, e porquê?',
+    pt: 'Quando decidiu parar, e por quê?',
     fr: 'Quand avez-vous décidé de vous arrêter, et pourquoi ?',
   },
   {

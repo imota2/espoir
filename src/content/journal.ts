@@ -46,14 +46,14 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Talvez a coragem de que falo não tenha nada de grandioso. Ela parece-se mais com a disposição de continuar a nomear o que se sente sem exigir que isso vire uma explicação estável. Dizer « não sei » numa conversa importante é um gesto pequeno, mas impede que uma certeza falsa ocupe o lugar da experiência. O desconforto que daí nasce é real. Nem todas as pessoas à nossa volta estão dispostas a ficar nesse desconforto connosco, e isso também precisa de ser dito sem ressentimento.',
+            pt: 'Talvez a coragem de que falo não tenha nada de grandioso. Ela se parece mais com a disposição de continuar nomeando o que se sente sem exigir que isso vire uma explicação estável. Dizer “não sei” numa conversa importante é um gesto pequeno, mas impede que uma certeza falsa ocupe o lugar da experiência. O desconforto que daí nasce é real. Nem todas as pessoas ao nosso redor estão dispostas a ficar nesse desconforto conosco, e isso também precisa de ser dito sem ressentimento.',
             fr: 'Peut-être le courage dont je parle n’a-t-il rien de grandiose. Il ressemble plutôt à la disposition de continuer à nommer ce que l’on ressent sans exiger que cela devienne une explication stable. Dire « je ne sais pas » dans une conversation importante est un geste modeste, mais il empêche une certitude fausse de prendre la place de l’expérience. Le malaise qui en naît est réel. Toutes les personnes autour de nous ne sont pas disposées à rester dans ce malaise avec nous, et cela aussi doit être dit sans ressentiment.',
           },
         },
         {
           type: 'p',
           text: {
-            pt: 'Não termino com uma regra. Se houvesse uma, ela contradiria o que acabei de dizer. Fico com uma imagem: a de um caderno com páginas em branco no fim, não por negligência, mas porque o último capítulo ainda está a ser escrito. Não é uma metáfora consoladora. É apenas a descrição mais honesta que encontrei para um dia comum, em que seguimos em frente sem ter terminado a frase.',
+            pt: 'Não termino com uma regra. Se houvesse uma, ela contradiria o que acabei de dizer. Fico com uma imagem: a de um caderno com páginas em branco no fim, não por negligência, mas porque o último capítulo ainda está sendo escrito. Não é uma metáfora consoladora. É apenas a descrição mais honesta que encontrei para um dia comum, em que seguimos em frente sem ter terminado a frase.',
             fr: 'Je ne termine pas avec une règle. S’il y en avait une, elle contredirait ce que je viens de dire. Je m’en tiens à une image : celle d’un cahier dont les dernières pages sont blanches, non par négligence, mais parce que le dernier chapitre est encore en train de s’écrire. Ce n’est pas une métaphore consolante. C’est seulement la description la plus honnête que j’aie trouvée pour une journée ordinaire, où nous avançons sans avoir achevé la phrase.',
           },
         },
@@ -85,14 +85,14 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Talvez a coragem de que falo não tenha nada de grandioso. Ela parece-se mais com a disposição de continuar a nomear o que se sente sem exigir que isso vire uma explicação estável. Dizer « não sei » numa conversa importante é um gesto pequeno, mas impede que uma certeza falsa ocupe o lugar da experiência. O desconforto que daí nasce é real. Nem todas as pessoas à nossa volta estão dispostas a ficar nesse desconforto connosco, e isso também precisa de ser dito sem ressentimento.',
+            pt: 'Talvez a coragem de que falo não tenha nada de grandioso. Ela se parece mais com a disposição de continuar nomeando o que se sente sem exigir que isso vire uma explicação estável. Dizer “não sei” numa conversa importante é um gesto pequeno, mas impede que uma certeza falsa ocupe o lugar da experiência. O desconforto que daí nasce é real. Nem todas as pessoas ao nosso redor estão dispostas a ficar nesse desconforto conosco, e isso também precisa de ser dito sem ressentimento.',
             fr: 'Peut-être le courage dont je parle n’a-t-il rien de grandiose. Il ressemble plutôt à la disposition de continuer à nommer ce que l’on ressent sans exiger que cela devienne une explication stable. Dire « je ne sais pas » dans une conversation importante est un geste modeste, mais il empêche une certitude fausse de prendre la place de l’expérience. Le malaise qui en naît est réel. Toutes les personnes autour de nous ne sont pas disposées à rester dans ce malaise avec nous, et cela aussi doit être dit sans ressentiment.',
           },
         },
         {
           type: 'p',
           text: {
-            pt: 'Não termino com uma regra. Se houvesse uma, ela contradiria o que acabei de dizer. Fico com uma imagem: a de um caderno com páginas em branco no fim, não por negligência, mas porque o último capítulo ainda está a ser escrito. Não é uma metáfora consoladora. É apenas a descrição mais honesta que encontrei para um dia comum, em que seguimos em frente sem ter terminado a frase.',
+            pt: 'Não termino com uma regra. Se houvesse uma, ela contradiria o que acabei de dizer. Fico com uma imagem: a de um caderno com páginas em branco no fim, não por negligência, mas porque o último capítulo ainda está sendo escrito. Não é uma metáfora consoladora. É apenas a descrição mais honesta que encontrei para um dia comum, em que seguimos em frente sem ter terminado a frase.',
             fr: 'Je ne termine pas avec une règle. S’il y en avait une, elle contredirait ce que je viens de dire. Je m’en tiens à une image : celle d’un cahier dont les dernières pages sont blanches, non par négligence, mais parce que le dernier chapitre est encore en train de s’écrire. Ce n’est pas une métaphore consolante. C’est seulement la description la plus honnête que j’aie trouvée pour une journée ordinaire, où nous avançons sans avoir achevé la phrase.',
           },
         },
@@ -135,7 +135,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'note',
           text: {
-            pt: 'O espoir não é terapia, diagnóstico nem serviço de emergência. Se o sofrimento se tornar difícil de suportar ou houver risco, contacte um profissional de saúde ou os serviços de emergência do seu país.',
+            pt: 'O espoir não é terapia, diagnóstico nem serviço de emergência. Se o sofrimento se tornar difícil de suportar ou houver risco, contate um profissional de saúde ou os serviços de emergência do seu país.',
             fr: 'espoir n’est ni une thérapie, ni un diagnostic, ni un service d’urgence. Si la souffrance devient difficile à supporter ou s’il y a un risque, contactez un professionnel de santé ou les services d’urgence de votre pays.',
           },
         },
@@ -174,7 +174,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'note',
           text: {
-            pt: 'O espoir não é terapia, diagnóstico nem serviço de emergência. Se o sofrimento se tornar difícil de suportar ou houver risco, contacte um profissional de saúde ou os serviços de emergência do seu país.',
+            pt: 'O espoir não é terapia, diagnóstico nem serviço de emergência. Se o sofrimento se tornar difícil de suportar ou houver risco, contate um profissional de saúde ou os serviços de emergência do seu país.',
             fr: 'espoir n’est ni une thérapie, ni un diagnostic, ni un service d’urgence. Si la souffrance devient difficile à supporter ou s’il y a un risque, contactez un professionnel de santé ou les services d’urgence de votre pays.',
           },
         },
@@ -217,7 +217,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Anotei uma frase à margem de um livro e depois esqueci por que razão a tinha anotado. A frase continuava lá, com a sua caligrafia desigual, e era ela que me devia dizer alguma coisa. Não disse. Ainda assim, ao encontrá-la, reconheci o estado em que a escrevera. A escrita privada funciona assim: não guarda conclusões, guarda vestígios de um modo de estar. Um caderno com rasuras é menos confiável do que um texto acabado e, por isso mesmo, mais próximo do que aconteceu.',
+            pt: 'Anotei uma frase à margem de um livro e depois esqueci por que a tinha anotado. A frase continuava lá, com a sua caligrafia desigual, e era ela que me devia dizer alguma coisa. Não disse. Ainda assim, ao encontrá-la, reconheci o estado em que a escrevera. A escrita privada funciona assim: não guarda conclusões, guarda vestígios de um modo de estar. Um caderno com rasuras é menos confiável do que um texto acabado e, por isso mesmo, mais próximo do que aconteceu.',
             fr: 'J’ai noté une phrase dans la marge d’un livre, puis j’ai oublié pourquoi je l’avais notée. La phrase était toujours là, avec son écriture inégale, et c’était à elle de me dire quelque chose. Elle n’a rien dit. Pourtant, en la retrouvant, j’ai reconnu l’état dans lequel je l’avais écrite. L’écriture privée fonctionne ainsi : elle ne garde pas des conclusions, elle garde des traces d’une manière d’être. Un carnet raturé est moins fiable qu’un texte achevé et, précisément pour cela, plus proche de ce qui s’est passé.',
           },
         },
@@ -247,7 +247,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Deixei a frase onde estava, sem acrescentar nada. O livro segue com a margem marcada, e daqui a meses talvez eu não saiba outra vez o que quis dizer. Ainda bem, talvez. Não a corrigi para a tornar mais clara; corrigi-la seria trocar o que aconteceu pelo que agora me apetecia ter dito. Uma nota que se resiste a explicar continua a ter uma vida própria, pequena e teimosa: a de ter sido suficiente no momento em que foi escrita.',
+            pt: 'Deixei a frase onde estava, sem acrescentar nada. O livro segue com a margem marcada, e daqui a meses talvez eu não saiba outra vez o que quis dizer. Ainda bem, talvez. Não a corrigi para a tornar mais clara; corrigi-la seria trocar o que aconteceu pelo que agora eu gostaria de ter dito. Uma nota que resiste a ser explicada continua a ter uma vida própria, pequena e teimosa: a de ter sido suficiente no momento em que foi escrita.',
             fr: 'J’ai laissé la phrase où elle était, sans rien ajouter. Le livre poursuit sa vie avec la marge marquée, et dans quelques mois je ne saurai peut-être plus ce que je voulais dire. Tant mieux, peut-être. Une note qui résiste à l’explication continue d’avoir une vie propre, petite et entêtée : celle d’avoir suffi au moment où elle a été écrite.',
           },
         },
@@ -256,7 +256,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Anotei uma frase à margem de um livro e depois esqueci por que razão a tinha anotado. A frase continuava lá, com a sua caligrafia desigual, e era ela que me devia dizer alguma coisa. Não disse. Ainda assim, ao encontrá-la, reconheci o estado em que a escrevera. A escrita privada funciona assim: não guarda conclusões, guarda vestígios de um modo de estar. Um caderno com rasuras é menos confiável do que um texto acabado e, por isso mesmo, mais próximo do que aconteceu.',
+            pt: 'Anotei uma frase à margem de um livro e depois esqueci por que a tinha anotado. A frase continuava lá, com a sua caligrafia desigual, e era ela que me devia dizer alguma coisa. Não disse. Ainda assim, ao encontrá-la, reconheci o estado em que a escrevera. A escrita privada funciona assim: não guarda conclusões, guarda vestígios de um modo de estar. Um caderno com rasuras é menos confiável do que um texto acabado e, por isso mesmo, mais próximo do que aconteceu.',
             fr: 'J’ai noté une phrase dans la marge d’un livre, puis j’ai oublié pourquoi je l’avais notée. La phrase était toujours là, avec son écriture inégale, et c’était à elle de me dire quelque chose. Elle n’a rien dit. Pourtant, en la retrouvant, j’ai reconnu l’état dans lequel je l’avais écrite. L’écriture privée fonctionne ainsi : elle ne garde pas des conclusions, elle garde des traces d’une manière d’être. Un carnet raturé est moins fiable qu’un texte achevé et, précisément pour cela, plus proche de ce qui s’est passé.',
           },
         },
@@ -286,7 +286,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Deixei a frase onde estava, sem acrescentar nada. O livro segue com a margem marcada, e daqui a meses talvez eu não saiba outra vez o que quis dizer. Ainda bem, talvez. Não a corrigi para a tornar mais clara; corrigi-la seria trocar o que aconteceu pelo que agora me apetecia ter dito. Uma nota que se resiste a explicar continua a ter uma vida própria, pequena e teimosa: a de ter sido suficiente no momento em que foi escrita.',
+            pt: 'Deixei a frase onde estava, sem acrescentar nada. O livro segue com a margem marcada, e daqui a meses talvez eu não saiba outra vez o que quis dizer. Ainda bem, talvez. Não a corrigi para a tornar mais clara; corrigi-la seria trocar o que aconteceu pelo que agora eu gostaria de ter dito. Uma nota que resiste a ser explicada continua a ter uma vida própria, pequena e teimosa: a de ter sido suficiente no momento em que foi escrita.',
             fr: 'J’ai laissé la phrase où elle était, sans rien ajouter. Le livre poursuit sa vie avec la marge marquée, et dans quelques mois je ne saurai peut-être plus ce que je voulais dire. Tant mieux, peut-être. Une note qui résiste à l’explication continue d’avoir une vie propre, petite et entêtée : celle d’avoir suffi au moment où elle a été écrite.',
           },
         },
@@ -299,7 +299,7 @@ export const journalPieces: JournalPiece[] = [
     format: 'analysis',
     title: { pt: 'A lentidão como categoria', fr: 'La lenteur comme catégorie' },
     subtitle: {
-      pt: 'Nem toda pressa é pressa: algumas são apenas medo de ficar',
+      pt: 'Nem toda pressa é pressa: algumas são apenas medo de ficar para trás',
       fr: 'Tout empressement n’est pas empressement : certains sont seulement la peur de rester',
     },
     summary: {
@@ -322,7 +322,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Quando dizemos que alguém é lento, podemos estar a falar de duas coisas incompatíveis. Num caso, a pessoa não acompanha o que é pedido e isso cria um problema prático. Noutro, a pessoa recusa dar uma resposta antes de ter compreendido a pergunta, e isso cria um problema de expectativa. O primeiro é um limite; o segundo é uma posição. Tratá-los como o mesmo fenómeno leva a conselhos que não servem: pedir pressa a quem precisa de tempo é tão inútil como pedir tempo a quem já não o tem.',
+            pt: 'Quando dizemos que alguém é lento, podemos estar falando de duas coisas incompatíveis. Num caso, a pessoa não acompanha o que é pedido e isso cria um problema prático. Em outro, a pessoa recusa dar uma resposta antes de ter compreendido a pergunta, e isso cria um problema de expectativa. O primeiro é um limite; o segundo é uma posição. Tratá-los como o mesmo fenómeno leva a conselhos que não servem: pedir pressa a quem precisa de tempo é tão inútil como pedir tempo a quem já não o tem.',
             fr: 'Lorsque nous disons de quelqu’un qu’il est lent, nous pouvons parler de deux choses incompatibles. Dans un cas, la personne ne suit pas ce qui est demandé et cela crée un problème pratique. Dans l’autre, elle refuse de répondre avant d’avoir compris la question et cela crée un problème d’attente. Le premier est une limite ; le second est une position. Les traiter comme le même phénomène conduit à des conseils inutiles : demander de la hâte à qui a besoin de temps est aussi vain que demander du temps à qui n’en a plus.',
           },
         },
@@ -344,7 +344,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Não proponho uma conclusão sobre qual ritmo é melhor. A água continua a passar sobre a pedra, e nós continuamos a medir os dias por aquilo que deles conseguimos mostrar. Algumas pessoas precisam de pressa para não se perderem; outras precisam de demora para não se ausentarem. Nenhuma das duas está a resolver uma equação. Entre as duas medidas há um intervalo que nenhuma calcula. Talvez baste reparar nele quando aparece, sem lhe dar um nome definitivo.',
+            pt: 'Não proponho uma conclusão sobre qual ritmo é melhor. A água continua a passar sobre a pedra, e nós continuamos medindo os dias por aquilo que deles conseguimos mostrar. Algumas pessoas precisam de pressa para não se perderem; outras precisam de demora para não se ausentarem. Nenhuma das duas está resolvendo uma equação. Entre as duas medidas há um intervalo que nenhuma calcula. Talvez baste reparar nele quando aparece, sem lhe dar um nome definitivo.',
             fr: 'Je ne propose pas de conclusion sur le meilleur rythme. L’eau continue de passer sur la pierre, et nous continuons à mesurer les jours à ce que nous pouvons en montrer. Certaines personnes ont besoin de hâte pour ne pas se perdre ; d’autres ont besoin de lenteur pour ne pas s’absenter. Aucune des deux ne résout une équation. Entre les deux mesures subsiste un intervalle qu’aucune ne calcule. Il suffit peut-être de le remarquer lorsqu’il apparaît, sans lui donner de nom définitif.',
           },
         },
@@ -361,7 +361,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Quando dizemos que alguém é lento, podemos estar a falar de duas coisas incompatíveis. Num caso, a pessoa não acompanha o que é pedido e isso cria um problema prático. Noutro, a pessoa recusa dar uma resposta antes de ter compreendido a pergunta, e isso cria um problema de expectativa. O primeiro é um limite; o segundo é uma posição. Tratá-los como o mesmo fenómeno leva a conselhos que não servem: pedir pressa a quem precisa de tempo é tão inútil como pedir tempo a quem já não o tem.',
+            pt: 'Quando dizemos que alguém é lento, podemos estar falando de duas coisas incompatíveis. Num caso, a pessoa não acompanha o que é pedido e isso cria um problema prático. Em outro, a pessoa recusa dar uma resposta antes de ter compreendido a pergunta, e isso cria um problema de expectativa. O primeiro é um limite; o segundo é uma posição. Tratá-los como o mesmo fenómeno leva a conselhos que não servem: pedir pressa a quem precisa de tempo é tão inútil como pedir tempo a quem já não o tem.',
             fr: 'Lorsque nous disons de quelqu’un qu’il est lent, nous pouvons parler de deux choses incompatibles. Dans un cas, la personne ne suit pas ce qui est demandé et cela crée un problème pratique. Dans l’autre, elle refuse de répondre avant d’avoir compris la question et cela crée un problème d’attente. Le premier est une limite ; le second est une position. Les traiter comme le même phénomène conduit à des conseils inutiles : demander de la hâte à qui a besoin de temps est aussi vain que demander du temps à qui n’en a plus.',
           },
         },
@@ -383,7 +383,7 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Não proponho uma conclusão sobre qual ritmo é melhor. A água continua a passar sobre a pedra, e nós continuamos a medir os dias por aquilo que deles conseguimos mostrar. Algumas pessoas precisam de pressa para não se perderem; outras precisam de demora para não se ausentarem. Nenhuma das duas está a resolver uma equação. Entre as duas medidas há um intervalo que nenhuma calcula. Talvez baste reparar nele quando aparece, sem lhe dar um nome definitivo.',
+            pt: 'Não proponho uma conclusão sobre qual ritmo é melhor. A água continua a passar sobre a pedra, e nós continuamos medindo os dias por aquilo que deles conseguimos mostrar. Algumas pessoas precisam de pressa para não se perderem; outras precisam de demora para não se ausentarem. Nenhuma das duas está resolvendo uma equação. Entre as duas medidas há um intervalo que nenhuma calcula. Talvez baste reparar nele quando aparece, sem lhe dar um nome definitivo.',
             fr: 'Je ne propose pas de conclusion sur le meilleur rythme. L’eau continue de passer sur la pierre, et nous continuons à mesurer les jours à ce que nous pouvons en montrer. Certaines personnes ont besoin de hâte pour ne pas se perdre ; d’autres ont besoin de lenteur pour ne pas s’absenter. Aucune des deux ne résout une équation. Entre les deux mesures subsiste un intervalle qu’aucune ne calcule. Il suffit peut-être de le remarquer lorsqu’il apparaît, sans lui donner de nom définitif.',
           },
         },
@@ -434,14 +434,14 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Escrever sobre isto tem um limite. Assim que transformo a postura numa frase, ela perde alguma coisa da sua forma. A escrita é uma tradução, e como toda a tradução favorece certos aspectos e abandona outros. Ainda assim, escrever não é inútil: ao procurar palavras, reparo no que antes atravessava sem ser notado. O objetivo não é fixar a memória, mas tornar visível o facto de que ela esteve presente. Há uma diferença entre compreender e simplesmente reconhecer, e nem tudo precisa de passar da segunda à primeira.',
+            pt: 'Escrever sobre isto tem um limite. Assim que transformo a postura numa frase, ela perde alguma coisa da sua forma. A escrita é uma tradução, e como toda a tradução favorece certos aspectos e abandona outros. Ainda assim, escrever não é inútil: ao procurar palavras, reparo no que antes atravessava sem ser notado. O objetivo não é fixar a memória, mas tornar visível o fato de que ela esteve presente. Há uma diferença entre compreender e simplesmente reconhecer, e nem tudo precisa de passar da segunda à primeira.',
             fr: 'Écrire à ce sujet a une limite. Dès que je transforme la posture en phrase, elle perd quelque chose de sa forme. L’écriture est une traduction et, comme toute traduction, elle privilégie certains aspects et en abandonne d’autres. Pourtant, écrire n’est pas inutile : en cherchant les mots, je remarque ce qui traversait sans être remarqué. Le but n’est pas de fixer le souvenir, mais de rendre visible qu’il était là. Il y a une différence entre comprendre et simplement reconnaître, et tout ne doit pas passer de la seconde à la première.',
           },
         },
         {
           type: 'p',
           text: {
-            pt: 'Quando caminho entre árvores, continuo a apanhar-me a reconhecer um jeito de pôr o pé que não é inteiramente meu. Não o analiso. Não lhe peço uma história. Tento segui-lo sem o transformar em prova de nada. Às vezes, ele nem chega a ser uma lembrança: é só um jeito de estar. Fica ali, com o cheiro da terra húmida e a luz baixa, como uma frase que o corpo disse antes de eu saber escutar.',
+            pt: 'Quando caminho entre árvores, continuo reconhecendo um jeito de pôr o pé que não é inteiramente meu. Não o analiso. Não lhe peço uma história. Tento segui-lo sem o transformar em prova de nada. Às vezes, ele nem chega a ser uma lembrança: é só um jeito de estar. Fica ali, com o cheiro da terra úmida e a luz baixa, como uma frase que o corpo disse antes de eu saber escutar.',
             fr: 'Lorsque je marche entre les arbres, je continue à me surprendre à reconnaître une manière de poser le pied qui n’est pas entièrement la mienne. Je ne l’analyse pas. Je ne lui demande pas d’histoire. Elle reste là, avec l’odeur de la terre humide et la lumière basse, comme une phrase que le corps a dite avant que je sache écouter.',
           },
         },
@@ -473,14 +473,14 @@ export const journalPieces: JournalPiece[] = [
         {
           type: 'p',
           text: {
-            pt: 'Escrever sobre isto tem um limite. Assim que transformo a postura numa frase, ela perde alguma coisa da sua forma. A escrita é uma tradução, e como toda a tradução favorece certos aspectos e abandona outros. Ainda assim, escrever não é inútil: ao procurar palavras, reparo no que antes atravessava sem ser notado. O objetivo não é fixar a memória, mas tornar visível o facto de que ela esteve presente. Há uma diferença entre compreender e simplesmente reconhecer, e nem tudo precisa de passar da segunda à primeira.',
+            pt: 'Escrever sobre isto tem um limite. Assim que transformo a postura numa frase, ela perde alguma coisa da sua forma. A escrita é uma tradução, e como toda a tradução favorece certos aspectos e abandona outros. Ainda assim, escrever não é inútil: ao procurar palavras, reparo no que antes atravessava sem ser notado. O objetivo não é fixar a memória, mas tornar visível o fato de que ela esteve presente. Há uma diferença entre compreender e simplesmente reconhecer, e nem tudo precisa de passar da segunda à primeira.',
             fr: 'Écrire à ce sujet a une limite. Dès que je transforme la posture en phrase, elle perd quelque chose de sa forme. L’écriture est une traduction et, comme toute traduction, elle privilégie certains aspects et en abandonne d’autres. Pourtant, écrire n’est pas inutile : en cherchant les mots, je remarque ce qui traversait sans être remarqué. Le but n’est pas de fixer le souvenir, mais de rendre visible qu’il était là. Il y a une différence entre comprendre et simplement reconnaître, et tout ne doit pas passer de la seconde à la première.',
           },
         },
         {
           type: 'p',
           text: {
-            pt: 'Quando caminho entre árvores, continuo a apanhar-me a reconhecer um jeito de pôr o pé que não é inteiramente meu. Não o analiso. Não lhe peço uma história. Tento segui-lo sem o transformar em prova de nada. Às vezes, ele nem chega a ser uma lembrança: é só um jeito de estar. Fica ali, com o cheiro da terra húmida e a luz baixa, como uma frase que o corpo disse antes de eu saber escutar.',
+            pt: 'Quando caminho entre árvores, continuo reconhecendo um jeito de pôr o pé que não é inteiramente meu. Não o analiso. Não lhe peço uma história. Tento segui-lo sem o transformar em prova de nada. Às vezes, ele nem chega a ser uma lembrança: é só um jeito de estar. Fica ali, com o cheiro da terra úmida e a luz baixa, como uma frase que o corpo disse antes de eu saber escutar.',
             fr: 'Lorsque je marche entre les arbres, je continue à me surprendre à reconnaître une manière de poser le pied qui n’est pas entièrement la mienne. Je ne l’analyse pas. Je ne lui demande pas d’histoire. Elle reste là, avec l’odeur de la terre humide et la lumière basse, comme une phrase que le corps a dite avant que je sache écouter.',
           },
         },

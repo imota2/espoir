@@ -52,7 +52,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
         'Sem conta, o diário, os favoritos, as notas e as preferências ficam apenas neste navegador.',
         'A conta é opcional: quando existe, a sincronização usa o projeto Supabase configurado e regras de acesso por usuário.',
         'Não há analytics, pixels publicitários nem rastreamento próprio.',
-        'Você pode exportar, corrigir e excluir os seus registos nas páginas Conta e Preferências.',
+        'Você pode exportar, corrigir e excluir os seus registros nas páginas Conta e Preferências.',
       ],
       tocTitle: 'Neste documento',
       sections: [
@@ -60,7 +60,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'responsavel',
           title: 'Quem é responsável pelos dados',
           paragraphs: [
-            'O espoir é uma publicação independente e sem fins comerciais. Não há pessoa jurídica, equipe editorial formal ou serviço de atendimento ao público por trás do site. Para efeitos da LGPD e do RGPD, o controlador é quem mantém esta publicação; como ainda não há canal de contacto público divulgado, este documento é a forma disponível de descrever o tratamento de dados.',
+            'O espoir é uma publicação independente e sem fins comerciais. Não há pessoa jurídica, equipe editorial formal ou serviço de atendimento ao público por trás do site. Para efeitos da LGPD e do RGPD, o controlador é quem mantém esta publicação; como ainda não há canal de contato público divulgado, este documento é a forma disponível de descrever o tratamento de dados.',
             'O site pode funcionar em dois regimes: sem conta, com tudo guardado no navegador, ou com conta, se um projeto Supabase estiver configurado. As regras abaixo cobrem os dois casos.',
           ],
         },
@@ -75,7 +75,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
             'Idioma e modo de leitura: escolhas suas, guardadas no navegador, para manter a interface como você a deixou.',
             'Diário (título, texto, categoria, data e marcação de favorito), rascunho e notas rápidas: escritos por você, usados apenas para mostrar as suas entradas e permitir pesquisa, filtros e exportação.',
             'Favoritos: identificadores dos conteúdos que você marca, para recuperá-los e alimentar a lista de leitura.',
-            'Dados de conta (endereço de e-mail, identificador do usuário e estado da sessão): fornecidos por você ou pelo provedor de login, usados para autenticar e sincronizar os seus registos.',
+            'Dados de conta (endereço de e-mail, identificador do usuário e estado da sessão): fornecidos por você ou pelo provedor de login, usados para autenticar e sincronizar os seus registros.',
             'Dados técnicos de conexão, como endereço IP e tipo de navegador: gerados automaticamente ao carregar a página e os serviços externos, necessários para entregar o conteúdo e manter a segurança.',
           ],
         },
@@ -83,18 +83,18 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'local',
           title: 'Dados guardados neste dispositivo',
           paragraphs: [
-            'Sem sessão iniciada, as entradas do diário, o rascunho, os favoritos, as notas e as preferências são gravados no armazenamento local (localStorage) deste navegador, sob chaves prefixadas por “espoir:”. O espoir não envia esses dados a um servidor.',
-            'Eles permanecem até você excluí-los na página Preferências ou limpar os dados do site no navegador. Não aparecem noutros dispositivos e podem desaparecer se usar o modo privado, se o navegador apagar dados ao fechar ou se o armazenamento estiver cheio.',
-            'Quem tiver acesso ao dispositivo, ou extensões do navegador com permissão para ler páginas, pode aceder a esses dados. Use o diário com essa limitação em mente.',
+            'Sem login ativo, as entradas do diário, o rascunho, os favoritos, as notas e as preferências são gravados no armazenamento local (localStorage) deste navegador, sob chaves prefixadas por “espoir:”. O espoir não envia esses dados a um servidor.',
+            'Eles permanecem até você excluí-los na página Preferências ou limpar os dados do site no navegador. Não aparecem em outros dispositivos e podem desaparecer se usar o modo privado, se o navegador apagar dados ao fechar ou se o armazenamento estiver cheio.',
+            'Quem tiver acesso ao dispositivo, ou extensões do navegador com permissão para ler páginas, pode acessar esses dados. Use o diário com essa limitação em mente.',
           ],
         },
         {
           id: 'conta',
           title: 'Conta e sincronização na nuvem',
           paragraphs: [
-            'A conta é opcional e só existe se o projeto tiver sido configurado com Supabase. Nesse caso, as entradas do diário e os favoritos são enviados ao projeto Supabase indicado. As tabelas diary_entries e favorites são protegidas por Row Level Security (RLS): cada registo pertence a um usuário e só esse usuário pode lê-lo, alterá-lo ou excluí-lo.',
+            'A conta é opcional e só existe se o projeto tiver sido configurado com Supabase. Nesse caso, as entradas do diário e os favoritos são enviados ao projeto Supabase indicado. As tabelas diary_entries e favorites são protegidas por Row Level Security (RLS): cada registro pertence a um usuário e só esse usuário pode lê-lo, alterá-lo ou excluí-lo.',
             'O navegador usa apenas a chave pública (anon/publishable) do Supabase. Nunca há uma chave de administrador (service_role) no código entregue ao navegador. A senha é processada pelo serviço de autenticação: o espoir nunca a recebe nem a guarda em texto simples.',
-            'A sessão é mantida pelo cliente de autenticação para evitar um novo login a cada visita. Sair da conta encerra a sessão no dispositivo usado; em computadores partilhados, use sempre essa opção ao terminar.',
+            'A sessão é mantida pelo cliente de autenticação para evitar um novo login a cada visita. Sair da conta encerra a sessão no dispositivo usado; em computadores compartilhados, use sempre essa opção ao terminar.',
             'Ao entrar numa conta, as entradas locais antigas não são enviadas automaticamente: a importação é uma ação explícita. As notas rápidas e o modo de leitura continuam locais, mesmo com conta ativa.',
           ],
         },
@@ -110,20 +110,20 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'terceiros',
           title: 'Serviços de terceiros',
           paragraphs: [
-            'Alguns recursos vêm de serviços externos: as fontes tipográficas são carregadas do Google Fonts e as fotografias do Unsplash. Ao abrir a página, o navegador liga-se diretamente a esses serviços, que podem registar endereço IP, tipo de navegador e outras informações técnicas conforme as suas próprias políticas.',
-            'O site é publicado como arquivos estáticos; o serviço de alojamento também pode registar pedidos de acesso para entrega de conteúdo e segurança. Quando há conta ativa, o Supabase processa os dados sincronizados.',
+            'Alguns recursos vêm de serviços externos: as fontes tipográficas são carregadas do Google Fonts e as fotografias do Unsplash. Ao abrir a página, o navegador liga-se diretamente a esses serviços, que podem registrar endereço IP, tipo de navegador e outras informações técnicas conforme as suas próprias políticas.',
+            'O site é publicado como arquivos estáticos; o serviço de hospedagem também pode registrar pedidos de acesso para entrega de conteúdo e segurança. Quando há conta ativa, o Supabase processa os dados sincronizados.',
             'Não há scripts de terceiros para medir audiência, pixels de publicidade nem ferramentas de remarketing.',
-            'Cada fornecedor tem a sua política de privacidade; as ligações úteis estão no fim deste documento.',
+            'Cada fornecedor tem a sua política de privacidade; os links úteis estão no fim deste documento.',
           ],
         },
         {
           id: 'bases',
           title: 'Bases legais e consentimento (LGPD / RGPD)',
           paragraphs: [
-            'Sem conta, o uso do armazenamento local para preferências e registos pessoais depende da sua escolha de usar as ferramentas. Você pode retirar esse consentimento a qualquer momento, excluindo os dados locais.',
-            'Com conta, o tratamento dos dados de autenticação e sincronização é necessário para executar o serviço que você pediu. Medidas de segurança e registos técnicos de acesso baseiam-se no interesse legítimo de manter o site disponível e protegido.',
+            'Sem conta, o uso do armazenamento local para preferências e registros pessoais depende da sua escolha de usar as ferramentas. Você pode retirar esse consentimento a qualquer momento, excluindo os dados locais.',
+            'Com conta, o tratamento dos dados de autenticação e sincronização é necessário para executar o serviço que você pediu. Medidas de segurança e registros técnicos de acesso baseiam-se no interesse legítimo de manter o site disponível e protegido.',
             'Não pedimos consentimento para publicidade porque não fazemos publicidade. Não há decisões automatizadas que produzam efeitos jurídicos ou significativos.',
-            'A LGPD pode aplicar-se no Brasil e o RGPD na Europa; a lei do seu país pode oferecer direitos adicionais. Nada neste documento retira direitos garantidos por lei.',
+            'A LGPD pode se aplicar no Brasil e o RGPD na Europa; a lei do seu país pode oferecer direitos adicionais. Nada neste documento retira direitos garantidos por lei.',
           ],
         },
         {
@@ -132,16 +132,16 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           paragraphs: [
             'O espoir não define cookies próprios para publicidade, análise ou rastreio. Não usamos pixels, impressão digital do navegador nem scripts de terceiros para seguir a sua navegação.',
             'O armazenamento local guarda idioma, modo de leitura, diário, rascunho, favoritos e notas. Com conta ativa, o cliente de autenticação pode guardar tokens de sessão nesse armazenamento ou em cookies definidos pelo provedor, necessários para manter a sessão.',
-            'Serviços externos como Google Fonts, Unsplash e Supabase podem definir os seus próprios cookies ao receber pedidos do seu navegador. Bloquear cookies de terceiros nas definições não impede a leitura do site, mas pode afetar o login.',
+            'Serviços externos como Google Fonts, Unsplash e Supabase podem definir os seus próprios cookies ao receber pedidos do seu navegador. Bloquear cookies de terceiros nas configurações não impede a leitura do site, mas pode afetar o login.',
           ],
         },
         {
           id: 'retencao',
-          title: 'Segurança, partilha e retenção',
+          title: 'Segurança, compartilhamento e retenção',
           paragraphs: [
-            'Não vendemos, alugamos nem partilhamos os seus dados com anunciantes. Os dados sincronizados ficam no projeto Supabase configurado e os restantes ficam no seu dispositivo. A publicação é estática e não tem base de dados própria.',
-            'O acesso à nuvem é limitado pelas políticas RLS e pelo uso da chave pública no navegador; o site publicado é servido por HTTPS. Ainda assim, nenhum sistema é absolutamente seguro: evite escrever no diário dados de outras pessoas sem consentimento e não partilhe as suas credenciais.',
-            'Os registos locais são conservados até você excluí-los ou limpar os dados do site. Os registos na nuvem são conservados até você excluí-los pela interface. Cópias de segurança dos fornecedores podem manter dados por mais algum tempo, conforme as políticas desses serviços.',
+            'Não vendemos, alugamos nem compartilhamos os seus dados com anunciantes. Os dados sincronizados ficam no projeto Supabase configurado e os restantes ficam no seu dispositivo. A publicação é estática e não tem base de dados própria.',
+            'O acesso à nuvem é limitado pelas políticas RLS e pelo uso da chave pública no navegador; o site publicado é servido por HTTPS. Ainda assim, nenhum sistema é absolutamente seguro: evite escrever no diário dados de outras pessoas sem consentimento e não compartilhe suas credenciais.',
+            'Os registros locais são conservados até você excluí-los ou limpar os dados do site. Os registros na nuvem são conservados até você excluí-los pela interface. Cópias de segurança dos fornecedores podem manter dados por mais algum tempo, conforme as políticas desses serviços.',
             'Não existe ainda uma função de exclusão da conta na interface. A exclusão das entradas do diário e dos favoritos está disponível na página Preferências. Não prometemos uma capacidade que ainda não existe.',
           ],
         },
@@ -149,9 +149,9 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'direitos',
           title: 'Direitos do titular dos dados',
           paragraphs: [
-            'Você pode confirmar a existência de dados, aceder ao seu conteúdo, corrigir entradas, exportar o diário em JSON, excluir entradas individualmente ou todas, e remover favoritos, notas e preferências. Essas ações estão nas páginas Diário, Recursos, Preferências e Conta.',
+            'Você pode confirmar a existência de dados, acessar seu conteúdo, corrigir entradas, exportar o diário em JSON, excluir entradas individualmente ou todas, e remover favoritos, notas e preferências. Essas ações estão nas páginas Diário, Recursos, Preferências e Conta.',
             'Com base na LGPD e no RGPD, você também pode pedir anonimização, portabilidade, informação sobre compartilhamentos e revisão de decisões automatizadas. Este projeto não toma decisões automatizadas.',
-            'O espoir não tem ainda um canal de contacto público. Enquanto ele não existe, os controlos da interface são a via disponível para exercer os seus direitos; pedidos que exijam ação do mantenedor não podem ser enviados por este site. Sugestões e correções podem ser encaminhadas pelo repositório do projeto, quando disponível.',
+            'O espoir ainda não tem um canal de contato público. Enquanto ele não existe, os controles da interface são a via disponível para exercer os seus direitos; pedidos que exijam ação do mantenedor não podem ser enviados por este site. Sugestões e correções podem ser encaminhadas pelo repositório do projeto, quando disponível.',
             'Retirar o consentimento não afeta a legalidade do tratamento realizado antes disso.',
           ],
         },
@@ -159,15 +159,15 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'transferencias',
           title: 'Transferências internacionais',
           paragraphs: [
-            'O espoir não transfere dados deliberadamente para fora do país. Os fornecedores de alojamento, autenticação, fontes e imagens podem processar informações em centros de dados de outros países, segundo as suas próprias políticas e garantias.',
-            'Se estiver fora do Brasil, a lei do seu país pode aplicar-se ao tratamento dos seus dados; consulte as políticas dos fornecedores listadas abaixo.',
+            'O espoir não transfere dados deliberadamente para fora do país. Os fornecedores de hospedagem, autenticação, fontes e imagens podem processar informações em centros de dados de outros países, segundo as suas próprias políticas e garantias.',
+            'Se estiver fora do Brasil, a lei do seu país pode se aplicar ao tratamento dos seus dados; consulte as políticas dos fornecedores listadas abaixo.',
           ],
         },
         {
           id: 'menores',
           title: 'Menores de idade',
           paragraphs: [
-            'O site é uma publicação de leitura e reflexão dirigida a adultos. Não solicitamos dados de crianças e não temos conhecimento de registos feitos por menores de 13 anos, ou da idade mínima aplicável no seu país quando essa idade for superior.',
+            'O site é uma publicação de leitura e reflexão dirigida a adultos. Não solicitamos dados de crianças e não temos conhecimento de registros feitos por menores de 13 anos, ou da idade mínima aplicável no seu país quando essa idade for superior.',
             'Se você é responsável por um menor e encontrar dados dele no site, use as ferramentas de exclusão disponíveis ou recorra ao repositório do projeto, quando estiver disponível.',
           ],
         },
@@ -176,7 +176,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           title: 'Alterações nesta política',
           paragraphs: [
             'Esta política pode ser atualizada quando o projeto ou a configuração mudar. A data no início indica a versão vigente. Não há notificação automática de alterações: consulte esta página periodicamente.',
-            'Quando uma alteração depender de um serviço externo, a redação das políticas desse serviço é da responsabilidade do respetivo fornecedor.',
+            'Quando uma alteração depender de um serviço externo, a redação das políticas desse serviço é de responsabilidade do fornecedor.',
           ],
         },
       ],
@@ -188,7 +188,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
         { label: 'LGPD — texto oficial (Planalto)', url: 'https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm' },
         { label: 'RGPD — texto oficial (União Europeia)', url: 'https://eur-lex.europa.eu/eli/reg/2016/679/oj' },
       ],
-      relatedTitle: 'Onde gerir os seus dados',
+      relatedTitle: 'Onde gerenciar os seus dados',
       related: [
         { label: 'Conta e sessão', to: '/conta' },
         { label: 'Preferências e exclusão local', to: '/preferencias' },
@@ -207,7 +207,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
         'Publicação independente, sem fins comerciais e sem serviços de saúde.',
         'Os textos são para leitura e reflexão, não diagnóstico nem aconselhamento profissional.',
         'A conta e a sincronização são opcionais; o diário é pessoal e de sua responsabilidade.',
-        'Conteúdos de terceiros continuam sob as regras dos respetivos proprietários.',
+        'Conteúdos de terceiros continuam sob as regras dos proprietários.',
       ],
       tocTitle: 'Neste documento',
       sections: [
@@ -215,7 +215,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'aceitacao',
           title: 'Aceitação e alcance',
           paragraphs: [
-            'Ao aceder ou usar qualquer página do espoir, você declara que leu e aceita estes termos e a política de privacidade. Se não concordar, não use o site.',
+            'Ao acessar ou usar qualquer página do espoir, você declara que leu e aceita estes termos e a política de privacidade. Se não concordar, não use o site.',
             'Estes termos aplicam-se a todas as páginas, conteúdos e ferramentas desta publicação. A versão vigente é a indicada pela data no início.',
           ],
         },
@@ -225,7 +225,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           paragraphs: [
             'O espoir é um espaço independente de leitura, reflexão e autoconhecimento, em português e francês. É uma publicação editorial simples, sem equipe institucional, fins comerciais ou cadastro obrigatório.',
             'O projeto não é clínica, consultório, serviço de emergência nem serviço de saúde. Não oferece psicoterapia, diagnóstico, tratamento, aconselhamento médico, jurídico ou financeiro.',
-            'Em situação de risco ou crise, contacte os serviços de emergência ou um profissional qualificado do seu país. Nenhum texto deste site substitui esse atendimento.',
+            'Em situação de risco ou crise, contate os serviços de emergência ou um profissional qualificado do seu país. Nenhum texto deste site substitui esse atendimento.',
           ],
         },
         {
@@ -233,17 +233,17 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           title: 'Conteúdo, fontes e opiniões',
           paragraphs: [
             'Os textos são oferecidos para leitura e reflexão. Reflexões, ensaios e notas exprimem um ponto de vista e não devem ser lidos como dados clínicos, evidência científica ou instruções de conduta.',
-            'As fichas da biblioteca evitam atribuir citações não verificadas. Quando uma informação não pode ser confirmada, ela não é apresentada como facto. Ainda assim, nenhuma publicação é infalível: verifique as fontes antes de reutilizar qualquer informação.',
-            'Fotografias e fontes tipográficas são recursos de terceiros; a sua utilização segue as licenças e as políticas dos respetivos proprietários.',
+            'As fichas da biblioteca evitam atribuir citações não verificadas. Quando uma informação não pode ser confirmada, ela não é apresentada como fato. Ainda assim, nenhuma publicação é infalível: verifique as fontes antes de reutilizar qualquer informação.',
+            'Fotografias e fontes tipográficas são recursos de terceiros; a sua utilização segue as licenças e as políticas dos proprietários.',
           ],
         },
         {
           id: 'uso',
           title: 'Uso permitido',
           paragraphs: [
-            'Você pode ler, pesquisar, marcar favoritos, partilhar ligações e usar as ferramentas pessoais para fins privados e não comerciais.',
-            'Não use o site para atividades ilegais, para tentar aceder a dados de outras pessoas, para sobrecarregar o serviço com pedidos automáticos ou para apresentar o conteúdo como seu.',
-            'A partilha deve preservar o contexto e o crédito da publicação. A reprodução integral ou o uso comercial de textos, imagens e marcas depende de autorização dos titulares dos direitos.',
+            'Você pode ler, pesquisar, marcar favoritos, compartilhar links e usar as ferramentas pessoais para fins privados e não comerciais.',
+            'Não use o site para atividades ilegais, para tentar acessar dados de outras pessoas, para sobrecarregar o serviço com pedidos automáticos ou para apresentar o conteúdo como seu.',
+            'O compartilhamento deve preservar o contexto e o crédito da publicação. A reprodução integral ou o uso comercial de textos, imagens e marcas depende de autorização dos titulares dos direitos.',
           ],
         },
         {
@@ -251,8 +251,8 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           title: 'Conta opcional',
           paragraphs: [
             'A criação de conta e a sincronização na nuvem dependem da configuração do projeto. Quando disponíveis, são opcionais: sem conta, o diário e os favoritos funcionam apenas no navegador.',
-            'Você é responsável pela confidencialidade da sua senha e pela segurança do dispositivo. Use a opção Sair ao terminar num computador partilhado.',
-            'Se o projeto não estiver configurado com Supabase, as funções de conta não existem e o site continua a funcionar no modo local.',
+            'Você é responsável pela confidencialidade da sua senha e pela segurança do dispositivo. Use a opção Sair ao terminar num computador compartilhado.',
+            'Se o projeto não estiver configurado com Supabase, as funções de conta não existem e o site continua funcionando no modo local.',
           ],
         },
         {
@@ -260,15 +260,15 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           title: 'Diário e ferramentas pessoais',
           paragraphs: [
             'O diário, os rascunhos, as notas e a lista de leitura são espaços privados. O conteúdo que você escreve é da sua responsabilidade: não insira dados de outras pessoas sem o consentimento delas.',
-            'O espoir não revê, não aprova e não se responsabiliza pelo que você escreve. As ferramentas de pesquisa, exportação e exclusão existem para você gerir os seus registos.',
-            'Guarde uma cópia de segurança se os registos forem importantes: sem conta, limpar os dados do navegador apaga-os; com conta, a exclusão na interface não pode ser anulada.',
+            'O espoir não revisa, não aprova e não se responsabiliza pelo que você escreve. As ferramentas de pesquisa, exportação e exclusão existem para você gerenciar os seus registros.',
+            'Guarde uma cópia de segurança se os registros forem importantes: sem conta, limpar os dados do navegador apaga-os; com conta, a exclusão na interface não pode ser desfeita.',
           ],
         },
         {
           id: 'externos',
-          title: 'Serviços externos e ligações',
+          title: 'Serviços externos e links',
           paragraphs: [
-            'O site carrega fontes e imagens de serviços externos e pode incluir ligações para outros endereços. Esses serviços têm regras próprias, sobre as quais o espoir não tem controlo.',
+            'O site carrega fontes e imagens de serviços externos e pode incluir links para outros endereços. Esses serviços têm regras próprias, sobre as quais o espoir não tem controle.',
             'A disponibilidade e o conteúdo de serviços de terceiros não são garantidos por esta publicação.',
           ],
         },
@@ -276,7 +276,7 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
           id: 'disponibilidade',
           title: 'Disponibilidade e alterações',
           paragraphs: [
-            'O conteúdo é fornecido “como está”. Podemos alterar, corrigir ou retirar textos e funcionalidades sem aviso prévio; a disponibilidade depende da configuração e do alojamento.',
+            'O conteúdo é fornecido “como está”. Podemos alterar, corrigir ou retirar textos e funcionalidades sem aviso prévio; a disponibilidade depende da configuração e da hospedagem.',
             'Não garantimos funcionamento ininterrupto nem ausência de erros. Se uma ferramenta deixar de estar disponível, os dados locais continuam no navegador até serem excluídos.',
             'A data no início identifica a versão destes termos. Continuar a usar o site após uma atualização significa aceitar a versão então publicada.',
           ],
@@ -291,9 +291,9 @@ export const legalDocs: Record<Locale, Record<LegalPage, LegalDocument>> = {
         },
         {
           id: 'contacto',
-          title: 'Contacto, correções e privacidade',
+          title: 'Contato, correções e privacidade',
           paragraphs: [
-            'Não há canal de contacto público configurado. Sugestões e correções de conteúdo podem ser enviadas pelo repositório do projeto, quando disponível.',
+            'Não há canal de contato público configurado. Sugestões e correções de conteúdo podem ser enviadas pelo repositório do projeto, quando disponível.',
             'Para questões sobre dados pessoais, consulte a política de privacidade e as páginas Conta e Preferências.',
           ],
         },

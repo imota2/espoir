@@ -27,7 +27,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Esta ficha apresenta Meditações, de Marco Aurélio, sem pretender substituir a leitura do texto. A obra é composta por notas escritas pelo próprio autor para si mesmo, em grego, e não por um tratado organizado para um público. Essa origem importa: o que encontramos são registos de um exame repetido, não um sistema fechado. A leitura pode, por isso, parecer fragmentária. É uma característica da obra, não um defeito da edição.',
+            pt: 'Esta ficha apresenta Meditações, de Marco Aurélio, sem pretender substituir a leitura do texto. A obra é composta por notas escritas pelo próprio autor para si mesmo, em grego, e não por um tratado organizado para um público. Essa origem importa: o que encontramos são registros de um exame repetido, não um sistema fechado. A leitura pode, por isso, parecer fragmentária. É uma característica da obra, não um defeito da edição.',
             fr: 'Cette fiche présente les Pensées pour moi-même de Marc Aurèle sans prétendre remplacer la lecture du texte. L’œuvre est composée de notes écrites par l’auteur lui-même, en grec, et non d’un traité organisé pour un public. Cette origine compte : ce que nous trouvons sont des traces d’un examen répété, non un système fermé. La lecture peut donc paraître fragmentaire. C’est une caractéristique de l’œuvre, non un défaut de l’édition.',
           },
         },
@@ -52,7 +52,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Esta ficha apresenta Meditações, de Marco Aurélio, sem pretender substituir a leitura do texto. A obra é composta por notas escritas pelo próprio autor para si mesmo, em grego, e não por um tratado organizado para um público. Essa origem importa: o que encontramos são registos de um exame repetido, não um sistema fechado. A leitura pode, por isso, parecer fragmentária. É uma característica da obra, não um defeito da edição.',
+            pt: 'Esta ficha apresenta Meditações, de Marco Aurélio, sem pretender substituir a leitura do texto. A obra é composta por notas escritas pelo próprio autor para si mesmo, em grego, e não por um tratado organizado para um público. Essa origem importa: o que encontramos são registros de um exame repetido, não um sistema fechado. A leitura pode, por isso, parecer fragmentária. É uma característica da obra, não um defeito da edição.',
             fr: 'Cette fiche présente les Pensées pour moi-même de Marc Aurèle sans prétendre remplacer la lecture du texte. L’œuvre est composée de notes écrites par l’auteur lui-même, en grec, et non d’un traité organisé pour un public. Cette origine compte : ce que nous trouvons sont des traces d’un examen répété, non un système fermé. La lecture peut donc paraître fragmentaire. C’est une caractéristique de l’œuvre, non un défaut de l’édition.',
           },
         },
@@ -109,7 +109,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A atenção aparece nos seus textos como uma qualidade rara, quase moral, que exige reconhecer a realidade como ela se apresenta, sem a corrigir apressadamente. Não é um método de relaxamento nem uma técnica de produtividade. A autora liga-a a uma forma de justiça: dar atenção a alguém é admitir que a vida dessa pessoa tem densidade. Esta ligação pode ser lida sem aceitar todas as premissas que a sustentam.',
+            pt: 'A atenção aparece nos seus textos como uma qualidade rara, quase moral, que exige reconhecer a realidade como ela se apresenta, sem a corrigir apressadamente. Não é um método de relaxamento nem uma técnica de produtividade. A autora liga-a a uma forma de justiça: dar atenção a alguém é admitir que a vida dessa pessoa tem densidade. Essa conexão pode ser lida sem aceitar todas as premissas que a sustentam.',
             fr: 'L’attention apparaît dans ses textes comme une qualité rare, presque morale, qui exige de reconnaître la réalité telle qu’elle se présente, sans la corriger à la hâte. Ce n’est ni une méthode de détente ni une technique de productivité. L’autrice la relie à une forme de justice : prêter attention à quelqu’un, c’est admettre que la vie de cette personne a de la densité. Ce lien peut être lu sans accepter toutes les prémisses qui le soutiennent.',
           },
         },
@@ -134,7 +134,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A atenção aparece nos seus textos como uma qualidade rara, quase moral, que exige reconhecer a realidade como ela se apresenta, sem a corrigir apressadamente. Não é um método de relaxamento nem uma técnica de produtividade. A autora liga-a a uma forma de justiça: dar atenção a alguém é admitir que a vida dessa pessoa tem densidade. Esta ligação pode ser lida sem aceitar todas as premissas que a sustentam.',
+            pt: 'A atenção aparece nos seus textos como uma qualidade rara, quase moral, que exige reconhecer a realidade como ela se apresenta, sem a corrigir apressadamente. Não é um método de relaxamento nem uma técnica de produtividade. A autora liga-a a uma forma de justiça: dar atenção a alguém é admitir que a vida dessa pessoa tem densidade. Essa conexão pode ser lida sem aceitar todas as premissas que a sustentam.',
             fr: 'L’attention apparaît dans ses textes comme une qualité rare, presque morale, qui exige de reconnaître la réalité telle qu’elle se présente, sans la corriger à la hâte. Ce n’est ni une méthode de détente ni une technique de productivité. L’autrice la relie à une forme de justice : prêter attention à quelqu’un, c’est admettre que la vie de cette personne a de la densité. Ce lien peut être lu sans accepter toutes les prémisses qui le soutiennent.',
           },
         },
@@ -159,7 +159,7 @@ export const libraryEntries: LibraryEntry[] = [
       fr: 'Une ressource rare, un geste et une condition',
     },
     summary: {
-      pt: 'Como a atenção aparece em diferentes tradições e por que razão não é o mesmo que concentração.',
+      pt: 'Como a atenção aparece em diferentes tradições e por que não é o mesmo que concentração.',
       fr: 'Comment l’attention apparaît dans différentes traditions et pourquoi elle n’est pas la même chose que la concentration.',
     },
     image: 'lake',
@@ -171,7 +171,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A atenção é um termo usado em muitos contextos diferentes. Em psicologia, designa um recurso limitado que seleciona parte do que nos rodeia. Em filosofia, pode designar uma disposição para reconhecer o que está presente sem o substituir por uma ideia já pronta. As duas aceções não se excluem, mas também não se confundem. Quando falamos de atenção no espoir, estamos sobretudo a falar da segunda, com a primeira como pano de fundo.',
+            pt: 'A atenção é um termo usado em muitos contextos diferentes. Em psicologia, designa um recurso limitado que seleciona parte do que nos rodeia. Em filosofia, pode designar uma disposição para reconhecer o que está presente sem o substituir por uma ideia já pronta. As duas acepções não se excluem, mas também não se confundem. Quando falamos de atenção no espoir, falamos sobretudo da segunda, com a primeira como pano de fundo.',
             fr: 'L’attention est un terme employé dans de nombreux contextes différents. En psychologie, elle désigne une ressource limitée qui sélectionne une partie de ce qui nous entoure. En philosophie, elle peut désigner une disposition à reconnaître ce qui est présent sans le remplacer par une idée déjà prête. Les deux sens ne s’excluent pas, mais ne se confondent pas davantage. Lorsque nous parlons d’attention dans espoir, nous parlons surtout du second, avec le premier pour arrière-plan.',
           },
         },
@@ -179,7 +179,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Podemos estar muito concentrados num objetivo e, no entanto, não ter reparado no que estava diante de nós. A concentração estreita o campo; o reconhecimento alarga-o. Esta diferença explica por que razão a atenção é por vezes descrita como uma forma de generosidade: ela dá tempo ao que não se impõe por si. Dar atenção não é aprovar o que se vê, nem aceitar tudo o que aparece. É apenas não decidir de antemão que certas coisas não merecem ser olhadas.',
+            pt: 'Podemos estar muito concentrados num objetivo e, no entanto, não ter reparado no que estava diante de nós. A concentração estreita o campo; o reconhecimento alarga-o. Esta diferença explica por que a atenção é por vezes descrita como uma forma de generosidade: ela dá tempo ao que não se impõe por si. Dar atenção não é aprovar o que se vê, nem aceitar tudo o que aparece. É apenas não decidir de antemão que certas coisas não merecem ser olhadas.',
             fr: 'On peut être très concentré sur un objectif et pourtant n’avoir rien remarqué de ce qui était devant nous. La concentration rétrécit le champ ; la reconnaissance l’élargit. Cette différence explique pourquoi l’attention est parfois décrite comme une forme de générosité : elle donne du temps à ce qui ne s’impose pas de lui-même. Prêter attention n’est pas approuver ce que l’on voit, ni accepter tout ce qui apparaît. C’est simplement ne pas décider à l’avance que certaines choses ne méritent pas d’être regardées.',
           },
         },
@@ -187,7 +187,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Convém não fazer da atenção uma virtude universal. Há situações em que desviar o olhar é uma forma de cuidado, e outras em que a atenção sustentada é impossível. Uma ficha introdutória deve também assinalar o que o termo não resolve: ele não é um diagnóstico, uma técnica terapêutica, e não substitui uma conversa com alguém. O que esta noção oferece é mais modesto: uma palavra para notar a diferença entre olhar e registar.',
+            pt: 'Convém não fazer da atenção uma virtude universal. Há situações em que desviar o olhar é uma forma de cuidado, e outras em que a atenção sustentada é impossível. Uma ficha introdutória deve também assinalar o que o termo não resolve: ele não é um diagnóstico nem uma técnica terapêutica e não substitui uma conversa com alguém. O que esta noção oferece é mais modesto: uma palavra para notar a diferença entre olhar e registrar.',
             fr: 'Il convient de ne pas faire de l’attention une vertu universelle. Il y a des situations où détourner le regard est une forme de soin, et d’autres où l’attention soutenue est impossible. Une fiche introductive doit aussi signaler ce que le terme ne résout pas : il n’est ni un diagnostic ni une technique thérapeutique et ne remplace pas une conversation avec quelqu’un. Ce que cette notion offre est plus modeste : un mot pour remarquer la différence entre regarder et enregistrer.',
           },
         },
@@ -196,7 +196,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A atenção é um termo usado em muitos contextos diferentes. Em psicologia, designa um recurso limitado que seleciona parte do que nos rodeia. Em filosofia, pode designar uma disposição para reconhecer o que está presente sem o substituir por uma ideia já pronta. As duas aceções não se excluem, mas também não se confundem. Quando falamos de atenção no espoir, estamos sobretudo a falar da segunda, com a primeira como pano de fundo.',
+            pt: 'A atenção é um termo usado em muitos contextos diferentes. Em psicologia, designa um recurso limitado que seleciona parte do que nos rodeia. Em filosofia, pode designar uma disposição para reconhecer o que está presente sem o substituir por uma ideia já pronta. As duas acepções não se excluem, mas também não se confundem. Quando falamos de atenção no espoir, falamos sobretudo da segunda, com a primeira como pano de fundo.',
             fr: 'L’attention est un terme employé dans de nombreux contextes différents. En psychologie, elle désigne une ressource limitée qui sélectionne une partie de ce qui nous entoure. En philosophie, elle peut désigner une disposition à reconnaître ce qui est présent sans le remplacer par une idée déjà prête. Les deux sens ne s’excluent pas, mais ne se confondent pas davantage. Lorsque nous parlons d’attention dans espoir, nous parlons surtout du second, avec le premier pour arrière-plan.',
           },
         },
@@ -204,7 +204,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Podemos estar muito concentrados num objetivo e, no entanto, não ter reparado no que estava diante de nós. A concentração estreita o campo; o reconhecimento alarga-o. Esta diferença explica por que razão a atenção é por vezes descrita como uma forma de generosidade: ela dá tempo ao que não se impõe por si. Dar atenção não é aprovar o que se vê, nem aceitar tudo o que aparece. É apenas não decidir de antemão que certas coisas não merecem ser olhadas.',
+            pt: 'Podemos estar muito concentrados num objetivo e, no entanto, não ter reparado no que estava diante de nós. A concentração estreita o campo; o reconhecimento alarga-o. Esta diferença explica por que a atenção é por vezes descrita como uma forma de generosidade: ela dá tempo ao que não se impõe por si. Dar atenção não é aprovar o que se vê, nem aceitar tudo o que aparece. É apenas não decidir de antemão que certas coisas não merecem ser olhadas.',
             fr: 'On peut être très concentré sur un objectif et pourtant n’avoir rien remarqué de ce qui était devant nous. La concentration rétrécit le champ ; la reconnaissance l’élargit. Cette différence explique pourquoi l’attention est parfois décrite comme une forme de générosité : elle donne du temps à ce qui ne s’impose pas de lui-même. Prêter attention n’est pas approuver ce que l’on voit, ni accepter tout ce qui apparaît. C’est simplement ne pas décider à l’avance que certaines choses ne méritent pas d’être regardées.',
           },
         },
@@ -212,7 +212,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Convém não fazer da atenção uma virtude universal. Há situações em que desviar o olhar é uma forma de cuidado, e outras em que a atenção sustentada é impossível. Uma ficha introdutória deve também assinalar o que o termo não resolve: ele não é um diagnóstico, uma técnica terapêutica, e não substitui uma conversa com alguém. O que esta noção oferece é mais modesto: uma palavra para notar a diferença entre olhar e registar.',
+            pt: 'Convém não fazer da atenção uma virtude universal. Há situações em que desviar o olhar é uma forma de cuidado, e outras em que a atenção sustentada é impossível. Uma ficha introdutória deve também assinalar o que o termo não resolve: ele não é um diagnóstico nem uma técnica terapêutica e não substitui uma conversa com alguém. O que esta noção oferece é mais modesto: uma palavra para notar a diferença entre olhar e registrar.',
             fr: 'Il convient de ne pas faire de l’attention une vertu universelle. Il y a des situations où détourner le regard est une forme de soin, et d’autres où l’attention soutenue est impossible. Une fiche introductive doit aussi signaler ce que le terme ne résout pas : il n’est ni un diagnostic ni une technique thérapeutique et ne remplace pas une conversation avec quelqu’un. Ce que cette notion offre est plus modeste : un mot pour remarquer la différence entre regarder et enregistrer.',
           },
         },
@@ -245,7 +245,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'O estoicismo é uma corrente filosófica que atravessou o mundo grego e o mundo romano. Surpreende, por vezes, a facilidade com que é reduzido a uma atitude de rigidez emocional. Essa redução é compreensível mas enganosa. O centro do interesse está menos em suprimir sentimentos do que em examinar os juízos que fazemos sobre eles. A escola ensinou, em registos diferentes, a distinguir o que nos é dado daquilo que acrescentamos.',
+            pt: 'O estoicismo é uma corrente filosófica que atravessou o mundo grego e o mundo romano. Surpreende, por vezes, a facilidade com que é reduzido a uma atitude de rigidez emocional. Essa redução é compreensível mas enganosa. O centro do interesse está menos em suprimir sentimentos do que em examinar os juízos que fazemos sobre eles. A escola ensinou, em registros diferentes, a distinguir o que nos é dado daquilo que acrescentamos.',
             fr: 'Le stoïcisme est un courant philosophique qui a traversé le monde grec et le monde romain. Il surprend parfois par la facilité avec laquelle il est réduit à une attitude de rigidité émotionnelle. Cette réduction est compréhensible mais trompeuse. Le centre de l’intérêt tient moins à supprimer les sentiments qu’à examiner les jugements que nous portons sur eux. L’école a enseigné, dans des registres variés, à distinguer ce qui nous est donné de ce que nous y ajoutons.',
           },
         },
@@ -270,7 +270,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'O estoicismo é uma corrente filosófica que atravessou o mundo grego e o mundo romano. Surpreende, por vezes, a facilidade com que é reduzido a uma atitude de rigidez emocional. Essa redução é compreensível mas enganosa. O centro do interesse está menos em suprimir sentimentos do que em examinar os juízos que fazemos sobre eles. A escola ensinou, em registos diferentes, a distinguir o que nos é dado daquilo que acrescentamos.',
+            pt: 'O estoicismo é uma corrente filosófica que atravessou o mundo grego e o mundo romano. Surpreende, por vezes, a facilidade com que é reduzido a uma atitude de rigidez emocional. Essa redução é compreensível mas enganosa. O centro do interesse está menos em suprimir sentimentos do que em examinar os juízos que fazemos sobre eles. A escola ensinou, em registros diferentes, a distinguir o que nos é dado daquilo que acrescentamos.',
             fr: 'Le stoïcisme est un courant philosophique qui a traversé le monde grec et le monde romain. Il surprend parfois par la facilité avec laquelle il est réduit à une attitude de rigidité émotionnelle. Cette réduction est compréhensible mais trompeuse. Le centre de l’intérêt tient moins à supprimer les sentiments qu’à examiner les jugements que nous portons sur eux. L’école a enseigné, dans des registres variés, à distinguer ce qui nous est donné de ce que nous y ajoutons.',
           },
         },
@@ -315,7 +315,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A solidão é um tema difícil de circunscrever porque o nome serve para experiências muito diferentes. Pode designar isolamento imposto, uma escolha temporária, ou simplesmente o facto de se estar sem companhia. Antes de qualquer avaliação, convém separar estas situações. Uma ficha como esta não decide qual delas é a verdadeira; ela apenas mostra que a palavra cobre um campo mais vasto do que costume admitir.',
+            pt: 'A solidão é um tema difícil de circunscrever porque o nome serve para experiências muito diferentes. Pode designar isolamento imposto, uma escolha temporária, ou simplesmente o fato de se estar sem companhia. Antes de qualquer avaliação, convém separar estas situações. Uma ficha como esta não decide qual delas é a verdadeira; ela apenas mostra que a palavra cobre um campo mais vasto do que costume admitir.',
             fr: 'La solitude est un thème difficile à circonscrire parce que le mot désigne des expériences très différentes. Il peut nommer un isolement subi, un choix provisoire, ou simplement le fait d’être sans compagnie. Avant toute évaluation, il convient de séparer ces situations. Une fiche comme celle-ci ne décide pas laquelle est la véritable ; elle montre seulement que le mot couvre un champ plus vaste que nous ne l’admettons d’ordinaire.',
           },
         },
@@ -331,7 +331,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Muitos textos foram escritos a partir de alguma forma de afastamento. Isso não significa que a solidão seja uma fonte, nem que a devamos procurar para escrever. Significa apenas que ela altera o ritmo da percepção: o que era dado como certo pode voltar a tornar-se estranho. O espoir lê a solidão por esse lado discreto, sem a transformar em virtude. Há registos na biblioteca que permitem continuar a pergunta por outras vias.',
+            pt: 'Muitos textos foram escritos a partir de alguma forma de afastamento. Isso não significa que a solidão seja uma fonte, nem que a devamos procurar para escrever. Significa apenas que ela altera o ritmo da percepção: o que era dado como certo pode voltar a tornar-se estranho. O espoir lê a solidão por esse lado discreto, sem a transformar em virtude. Há registros na biblioteca que permitem continuar a pergunta por outras vias.',
             fr: 'De nombreux textes ont été écrits depuis une forme ou une autre d’éloignement. Cela ne signifie pas que la solitude soit une source, ni qu’il faille la chercher pour écrire. Cela veut dire seulement qu’elle modifie le rythme de la perception : ce qui allait de soi peut redevenir étranger. espoir lit la solitude par ce côté discret, sans en faire une vertu. Les références proches de la bibliothèque permettent de poursuivre la question par d’autres voies.',
           },
         },
@@ -340,7 +340,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A solidão é um tema difícil de circunscrever porque o nome serve para experiências muito diferentes. Pode designar isolamento imposto, uma escolha temporária, ou simplesmente o facto de se estar sem companhia. Antes de qualquer avaliação, convém separar estas situações. Uma ficha como esta não decide qual delas é a verdadeira; ela apenas mostra que a palavra cobre um campo mais vasto do que costume admitir.',
+            pt: 'A solidão é um tema difícil de circunscrever porque o nome serve para experiências muito diferentes. Pode designar isolamento imposto, uma escolha temporária, ou simplesmente o fato de se estar sem companhia. Antes de qualquer avaliação, convém separar estas situações. Uma ficha como esta não decide qual delas é a verdadeira; ela apenas mostra que a palavra cobre um campo mais vasto do que costume admitir.',
             fr: 'La solitude est un thème difficile à circonscrire parce que le mot désigne des expériences très différentes. Il peut nommer un isolement subi, un choix provisoire, ou simplement le fait d’être sans compagnie. Avant toute évaluation, il convient de séparer ces situations. Une fiche comme celle-ci ne décide pas laquelle est la véritable ; elle montre seulement que le mot couvre un champ plus vaste que nous ne l’admettons d’ordinaire.',
           },
         },
@@ -356,7 +356,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Muitos textos foram escritos a partir de alguma forma de afastamento. Isso não significa que a solidão seja uma fonte, nem que a devamos procurar para escrever. Significa apenas que ela altera o ritmo da percepção: o que era dado como certo pode voltar a tornar-se estranho. O espoir lê a solidão por esse lado discreto, sem a transformar em virtude. Há registos na biblioteca que permitem continuar a pergunta por outras vias.',
+            pt: 'Muitos textos foram escritos a partir de alguma forma de afastamento. Isso não significa que a solidão seja uma fonte, nem que a devamos procurar para escrever. Significa apenas que ela altera o ritmo da percepção: o que era dado como certo pode voltar a tornar-se estranho. O espoir lê a solidão por esse lado discreto, sem a transformar em virtude. Há registros na biblioteca que permitem continuar a pergunta por outras vias.',
             fr: 'De nombreux textes ont été écrits depuis une forme ou une autre d’éloignement. Cela ne signifie pas que la solitude soit une source, ni qu’il faille la chercher pour écrire. Cela veut dire seulement qu’elle modifie le rythme de la perception : ce qui allait de soi peut redevenir étranger. espoir lit la solitude par ce côté discret, sans en faire une vertu. Les références proches de la bibliothèque permettent de poursuivre la question par d’autres voies.',
           },
         },
@@ -463,15 +463,15 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Ser e Tempo é uma obra de Martin Heidegger. Uma ficha introdutória corre o risco de simplificar aquilo que o texto tornou deliberadamente difícil. Por isso, este registo não oferece um resumo do argumento. Apenas assinala uma pergunta que percorre a obra: o que queremos dizer quando falamos de ser, e de que modo essa pergunta se liga à experiência de existir. A leitura da obra continua por conta de cada pessoa.',
+            pt: 'Ser e Tempo é uma obra de Martin Heidegger. Uma ficha introdutória corre o risco de simplificar aquilo que o texto tornou deliberadamente difícil. Por isso, este registro não oferece um resumo do argumento. Apenas assinala uma pergunta que percorre a obra: o que queremos dizer quando falamos de ser, e de que modo essa pergunta se liga à experiência de existir. A leitura da obra continua por conta de cada pessoa.',
             fr: 'Être et Temps est une œuvre de Martin Heidegger. Une fiche introductive risque de simplifier ce que le texte a rendu délibérément difficile. C’est pourquoi cette notice n’offre pas de résumé de l’argument. Elle signale seulement une question qui traverse l’œuvre : que voulons-nous dire lorsque nous parlons de l’être, et comment cette question se relie à l’expérience d’exister. La lecture de l’œuvre reste l’affaire de chacun.',
           },
         },
-        { type: 'h2', text: { pt: 'A pergunta e o quotidiano', fr: 'La question et le quotidien' } },
+        { type: 'h2', text: { pt: 'A pergunta e o cotidiano', fr: 'La question et le quotidien' } },
         {
           type: 'p',
           text: {
-            pt: 'O livro aproxima-se dessa pergunta a partir de características da vida corrente: o uso de objectos, o trabalho, a convivência, o modo como nos orientamos no dia-a-dia. O que parece familiar torna-se, então, matéria de análise. Não se trata de procurar uma definição imediata, mas de mostrar que a pergunta foi esquecida precisamente porque as respostas práticas pareciam suficientes. É um percurso longo, e esta ficha não o representa.',
+            pt: 'O livro se aproxima dessa pergunta a partir de características da vida corrente: o uso de objetos, o trabalho, a convivência, o modo como nos orientamos no dia a dia. O que parece familiar torna-se, então, matéria de análise. Não se trata de procurar uma definição imediata, mas de mostrar que a pergunta foi esquecida precisamente porque as respostas práticas pareciam suficientes. É um percurso longo, e esta ficha não o representa.',
             fr: 'Le livre s’approche de cette question à partir de traits de la vie courante : l’usage des objets, le travail, la cohabitation, la manière dont nous nous orientons au quotidien. Ce qui paraît familier devient alors matière d’analyse. Il ne s’agit pas de chercher une définition immédiate, mais de montrer que la question a été oubliée précisément parce que les réponses pratiques semblaient suffire. C’est un long parcours, et cette fiche ne le représente pas.',
           },
         },
@@ -479,7 +479,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A segunda parte do título não é um acrescento: o tempo aparece ligado à forma finita da existência humana. Esta ligação não precisa de ser aqui explicada em detalhe. Basta notar que ela impede uma leitura puramente abstracta. A obra não fala de um tempo neutro, medido em intervalos, mas do modo como a própria vida se reconhece como limitada. Quem procura uma introdução mais ampla pode começar pelas fichas sobre duração e atenção.',
+            pt: 'A segunda parte do título não é um acréscimo: o tempo aparece ligado à forma finita da existência humana. Essa conexão não precisa ser explicada aqui em detalhes. Basta notar que ela impede uma leitura puramente abstrata. A obra não fala de um tempo neutro, medido em intervalos, mas do modo como a própria vida se reconhece como limitada. Quem procura uma introdução mais ampla pode começar pelas fichas sobre duração e atenção.',
             fr: 'La seconde partie du titre n’est pas un ajout : le temps apparaît lié à la forme finie de l’existence humaine. Ce lien n’a pas besoin d’être expliqué ici en détail. Il suffit de remarquer qu’il empêche une lecture purement abstraite. L’œuvre ne parle pas d’un temps neutre, mesuré en intervalles, mais de la manière dont la vie se reconnaît elle-même comme limitée. Pour une introduction plus large, on peut commencer par les fiches sur la durée et l’attention.',
           },
         },
@@ -488,15 +488,15 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Ser e Tempo é uma obra de Martin Heidegger. Uma ficha introdutória corre o risco de simplificar aquilo que o texto tornou deliberadamente difícil. Por isso, este registo não oferece um resumo do argumento. Apenas assinala uma pergunta que percorre a obra: o que queremos dizer quando falamos de ser, e de que modo essa pergunta se liga à experiência de existir. A leitura da obra continua por conta de cada pessoa.',
+            pt: 'Ser e Tempo é uma obra de Martin Heidegger. Uma ficha introdutória corre o risco de simplificar aquilo que o texto tornou deliberadamente difícil. Por isso, este registro não oferece um resumo do argumento. Apenas assinala uma pergunta que percorre a obra: o que queremos dizer quando falamos de ser, e de que modo essa pergunta se liga à experiência de existir. A leitura da obra continua por conta de cada pessoa.',
             fr: 'Être et Temps est une œuvre de Martin Heidegger. Une fiche introductive risque de simplifier ce que le texte a rendu délibérément difficile. C’est pourquoi cette notice n’offre pas de résumé de l’argument. Elle signale seulement une question qui traverse l’œuvre : que voulons-nous dire lorsque nous parlons de l’être, et comment cette question se relie à l’expérience d’exister. La lecture de l’œuvre reste l’affaire de chacun.',
           },
         },
-        { type: 'h2', text: { pt: 'A pergunta e o quotidiano', fr: 'La question et le quotidien' } },
+        { type: 'h2', text: { pt: 'A pergunta e o cotidiano', fr: 'La question et le quotidien' } },
         {
           type: 'p',
           text: {
-            pt: 'O livro aproxima-se dessa pergunta a partir de características da vida corrente: o uso de objectos, o trabalho, a convivência, o modo como nos orientamos no dia-a-dia. O que parece familiar torna-se, então, matéria de análise. Não se trata de procurar uma definição imediata, mas de mostrar que a pergunta foi esquecida precisamente porque as respostas práticas pareciam suficientes. É um percurso longo, e esta ficha não o representa.',
+            pt: 'O livro se aproxima dessa pergunta a partir de características da vida corrente: o uso de objetos, o trabalho, a convivência, o modo como nos orientamos no dia a dia. O que parece familiar torna-se, então, matéria de análise. Não se trata de procurar uma definição imediata, mas de mostrar que a pergunta foi esquecida precisamente porque as respostas práticas pareciam suficientes. É um percurso longo, e esta ficha não o representa.',
             fr: 'Le livre s’approche de cette question à partir de traits de la vie courante : l’usage des objets, le travail, la cohabitation, la manière dont nous nous orientons au quotidien. Ce qui paraît familier devient alors matière d’analyse. Il ne s’agit pas de chercher une définition immédiate, mais de montrer que la question a été oubliée précisément parce que les réponses pratiques semblaient suffire. C’est un long parcours, et cette fiche ne le représente pas.',
           },
         },
@@ -504,7 +504,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'A segunda parte do título não é um acrescento: o tempo aparece ligado à forma finita da existência humana. Esta ligação não precisa de ser aqui explicada em detalhe. Basta notar que ela impede uma leitura puramente abstracta. A obra não fala de um tempo neutro, medido em intervalos, mas do modo como a própria vida se reconhece como limitada. Quem procura uma introdução mais ampla pode começar pelas fichas sobre duração e atenção.',
+            pt: 'A segunda parte do título não é um acréscimo: o tempo aparece ligado à forma finita da existência humana. Essa conexão não precisa ser explicada aqui em detalhes. Basta notar que ela impede uma leitura puramente abstrata. A obra não fala de um tempo neutro, medido em intervalos, mas do modo como a própria vida se reconhece como limitada. Quem procura uma introdução mais ampla pode começar pelas fichas sobre duração e atenção.',
             fr: 'La seconde partie du titre n’est pas un ajout : le temps apparaît lié à la forme finie de l’existence humaine. Ce lien n’a pas besoin d’être expliqué ici en détail. Il suffit de remarquer qu’il empêche une lecture purement abstraite. L’œuvre ne parle pas d’un temps neutre, mesuré en intervalles, mais de la manière dont la vie se reconnaît elle-même comme limitée. Pour une introduction plus large, on peut commencer par les fiches sur la durée et l’attention.',
           },
         },
@@ -545,7 +545,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Os temas do absurdo e da revolta aparecem nos seus ensaios e na ficção. Não são fórmulas para resolver uma questão, mas maneiras de a manter aberta. No primeiro caso, o problema está na distância entre o que esperamos do mundo e o que ele oferece. No segundo, está na decisão de não responder a essa distância com a indiferença. A ficção e o ensaio tratam estas perguntas em registos distintos, sem que uma forma substitua a outra.',
+            pt: 'Os temas do absurdo e da revolta aparecem nos seus ensaios e na ficção. Não são fórmulas para resolver uma questão, mas maneiras de a manter aberta. No primeiro caso, o problema está na distância entre o que esperamos do mundo e o que ele oferece. No segundo, está na decisão de não responder a essa distância com a indiferença. A ficção e o ensaio tratam estas perguntas em registros distintos, sem que uma forma substitua a outra.',
             fr: 'Les thèmes de l’absurde et de la révolte apparaissent dans ses essais comme dans sa fiction. Ce ne sont pas des formules pour résoudre une question, mais des manières de la maintenir ouverte. Dans le premier cas, le problème tient à la distance entre ce que nous attendons du monde et ce qu’il offre. Dans le second, il tient à la décision de ne pas répondre à cette distance par l’indifférence. Le roman et l’essai traitent ces questions dans des registres distincts, sans qu’une forme remplace l’autre.',
           },
         },
@@ -570,7 +570,7 @@ export const libraryEntries: LibraryEntry[] = [
         {
           type: 'p',
           text: {
-            pt: 'Os temas do absurdo e da revolta aparecem nos seus ensaios e na ficção. Não são fórmulas para resolver uma questão, mas maneiras de a manter aberta. No primeiro caso, o problema está na distância entre o que esperamos do mundo e o que ele oferece. No segundo, está na decisão de não responder a essa distância com a indiferença. A ficção e o ensaio tratam estas perguntas em registos distintos, sem que uma forma substitua a outra.',
+            pt: 'Os temas do absurdo e da revolta aparecem nos seus ensaios e na ficção. Não são fórmulas para resolver uma questão, mas maneiras de a manter aberta. No primeiro caso, o problema está na distância entre o que esperamos do mundo e o que ele oferece. No segundo, está na decisão de não responder a essa distância com a indiferença. A ficção e o ensaio tratam estas perguntas em registros distintos, sem que uma forma substitua a outra.',
             fr: 'Les thèmes de l’absurde et de la révolte apparaissent dans ses essais comme dans sa fiction. Ce ne sont pas des formules pour résoudre une question, mais des manières de la maintenir ouverte. Dans le premier cas, le problème tient à la distance entre ce que nous attendons du monde et ce qu’il offre. Dans le second, il tient à la décision de ne pas répondre à cette distance par l’indifférence. Le roman et l’essai traitent ces questions dans des registres distincts, sans qu’une forme remplace l’autre.',
           },
         },

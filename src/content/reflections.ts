@@ -141,7 +141,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Um dia pode ser cheio de tarefas e não deixar contorno. Outro pode ter sido quase vazio e voltar com nitidez durante anos. Não há aqui uma moralidade escondida, nem uma recomendação para fazer menos. A diferença está no tipo de atenção: se ela foi distribuída por tudo ou se pousou em algum lugar. É possível passar uma manhã inteira a responder mensagens e não se lembrar de nenhuma; é possível caminhar até à esquina e guardar para sempre a luz sobre uma parede. O que resta não é o que ocupou mais tempo, mas o que encontrou um lugar onde ficar.',
+            pt: 'Um dia pode ser cheio de tarefas e não deixar contorno. Outro pode ter sido quase vazio e voltar com nitidez durante anos. Não há aqui uma moralidade escondida, nem uma recomendação para fazer menos. A diferença está no tipo de atenção: se ela foi distribuída por tudo ou se pousou em algum lugar. É possível passar uma manhã inteira a responder mensagens e não se lembrar de nenhuma; é possível caminhar até a esquina e guardar para sempre a luz sobre uma parede. O que resta não é o que ocupou mais tempo, mas o que encontrou um lugar onde ficar.',
             fr: 'Une journée peut être remplie de tâches et ne laisser aucun contour. Une autre aura été presque vide et reviendra avec netteté pendant des années. Il n’y a ici aucune moralité cachée, ni conseil de faire moins. La différence tient au genre d’attention : si elle a été répartie sur tout ou si elle s’est posée quelque part. On peut passer une matinée entière à répondre à des messages et ne s’en souvenir d’aucun ; on peut marcher jusqu’au coin de la rue et garder à jamais la lumière sur un mur. Ce qui reste n’est pas ce qui a occupé le plus de temps, mais ce qui a trouvé une place où demeurer.',
           },
         },
@@ -180,7 +180,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Um dia pode ser cheio de tarefas e não deixar contorno. Outro pode ter sido quase vazio e voltar com nitidez durante anos. Não há aqui uma moralidade escondida, nem uma recomendação para fazer menos. A diferença está no tipo de atenção: se ela foi distribuída por tudo ou se pousou em algum lugar. É possível passar uma manhã inteira a responder mensagens e não se lembrar de nenhuma; é possível caminhar até à esquina e guardar para sempre a luz sobre uma parede. O que resta não é o que ocupou mais tempo, mas o que encontrou um lugar onde ficar.',
+            pt: 'Um dia pode ser cheio de tarefas e não deixar contorno. Outro pode ter sido quase vazio e voltar com nitidez durante anos. Não há aqui uma moralidade escondida, nem uma recomendação para fazer menos. A diferença está no tipo de atenção: se ela foi distribuída por tudo ou se pousou em algum lugar. É possível passar uma manhã inteira a responder mensagens e não se lembrar de nenhuma; é possível caminhar até a esquina e guardar para sempre a luz sobre uma parede. O que resta não é o que ocupou mais tempo, mas o que encontrou um lugar onde ficar.',
             fr: 'Une journée peut être remplie de tâches et ne laisser aucun contour. Une autre aura été presque vide et reviendra avec netteté pendant des années. Il n’y a ici aucune moralité cachée, ni conseil de faire moins. La différence tient au genre d’attention : si elle a été répartie sur tout ou si elle s’est posée quelque part. On peut passer une matinée entière à répondre à des messages et ne s’en souvenir d’aucun ; on peut marcher jusqu’au coin de la rue et garder à jamais la lumière sur un mur. Ce qui reste n’est pas ce qui a occupé le plus de temps, mais ce qui a trouvé une place où demeurer.',
           },
         },
@@ -214,7 +214,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Voltei a uma rua que não tinha mudado tanto quanto eu esperava. A fachada continuava com a mesma cor, mas o passeio tinha uma inclinação diferente da que eu recordava, ou talvez o meu corpo é que tivesse mudado de altura. Antes de eu saber dizer qual era a porta, os pés já tinham abrandado. Este reconhecimento não comparece como uma lembrança com data; comparece como uma certeza muda, difícil de argumentar. É estranho voltar a um lugar que nos reconhece mais depressa do que nós o reconhecemos.',
+            pt: 'Voltei a uma rua que não tinha mudado tanto quanto eu esperava. A fachada continuava com a mesma cor, mas o passeio tinha uma inclinação diferente da que eu recordava, ou talvez o meu corpo é que tivesse mudado de altura. Antes de eu saber dizer qual era a porta, os pés já tinham desacelerado. Este reconhecimento não comparece como uma lembrança com data; comparece como uma certeza muda, difícil de argumentar. É estranho voltar a um lugar que nos reconhece mais depressa do que nós o reconhecemos.',
             fr: 'Je suis revenu dans une rue qui n’avait pas changé autant que je l’attendais. La façade avait gardé sa couleur, mais le trottoir avait une pente différente de celle dont je me souvenais, ou peut-être était-ce mon corps qui avait changé de taille. Avant que je puisse dire quelle était la porte, mes pas avaient déjà ralenti. Cette reconnaissance ne se présente pas comme un souvenir daté ; elle se présente comme une certitude muette, difficile à argumenter. Il est étrange de revenir dans un lieu qui nous reconnaît plus vite que nous ne le reconnaissons.',
           },
         },
@@ -222,14 +222,14 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Um cheiro de tinta, o som de uma persiana, a altura de um corrimão: estes detalhes não chegam como frases, mas alteram imediatamente o modo como estamos ali. É por eles que voltamos, muito antes de evocar pessoas ou conversas. A memória não funciona como um arquivo que se abre e se fecha; funciona mais como uma capacidade de ser atingido de novo por aquilo que já nos atingiu. Isso explica por que razão uma visita pode desfazer anos de descrição: o que era uma ideia sobre o passado passa a ter peso, temperatura e resistência.',
+            pt: 'Um cheiro de tinta, o som de uma persiana, a altura de um corrimão: estes detalhes não chegam como frases, mas alteram imediatamente o modo como estamos ali. É por eles que voltamos, muito antes de evocar pessoas ou conversas. A memória não funciona como um arquivo que se abre e se fecha; funciona mais como uma capacidade de ser atingido de novo por aquilo que já nos atingiu. Isso explica por que uma visita pode desfazer anos de descrição: o que era uma ideia sobre o passado passa a ter peso, temperatura e resistência.',
             fr: 'Une odeur de peinture, le bruit d’un store, la hauteur d’une rampe : ces détails n’arrivent pas comme des phrases, mais modifient aussitôt notre manière d’être là. C’est par eux que nous revenons, bien avant d’évoquer des personnes ou des conversations. La mémoire ne fonctionne pas comme une archive qu’on ouvre et qu’on referme ; elle ressemble plutôt à la capacité d’être touché à nouveau par ce qui nous a déjà touchés. Cela explique pourquoi une visite peut défaire des années de description : ce qui était une idée sur le passé se met à avoir un poids, une température et une résistance.',
           },
         },
         {
           type: 'p',
           text: {
-            pt: 'Voltar também mostra o que mudou, e essa parte é menos confortável. O lugar continua, mas já não é o mesmo porque nós não somos os mesmos; acrescentámos camadas que o olhar antigo não previa. A memória não se limita a conservar: ela reescreve-se cada vez que a usamos. A continuidade que imaginamos é mais modesta do que supomos — não um fio intacto, mas um gesto repetido de reconhecimento. Ainda assim, esse gesto basta para que uma vida se conte como uma vida.',
+            pt: 'Voltar também mostra o que mudou, e essa parte é menos confortável. O lugar continua, mas já não é o mesmo porque nós não somos os mesmos; acrescentamos camadas que o olhar antigo não previa. A memória não se limita a conservar: ela se reescreve cada vez que a usamos. A continuidade que imaginamos é mais modesta do que supomos — não um fio intacto, mas um gesto repetido de reconhecimento. Ainda assim, esse gesto basta para que uma vida se conte como uma vida.',
             fr: 'Revenir montre aussi ce qui a changé, et cette partie est moins confortable. Le lieu demeure, mais il n’est plus le même parce que nous ne sommes plus les mêmes ; nous avons ajouté des couches que l’ancien regard ne prévoyait pas. La mémoire ne se contente pas de conserver : elle se réécrit chaque fois que nous l’utilisons. La continuité que nous imaginons est plus modeste que nous ne le pensons — non pas un fil intact, mais un geste répété de reconnaissance. Ce geste suffit pourtant à ce qu’une vie se raconte comme une vie.',
           },
         },
@@ -237,7 +237,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Se a memória se reescreve, a identidade também não é um bloco fechado. Ela é antes uma narrativa cosida com restos de regressos, com versões de nós que já não assinam o que escreveram. Não estamos obrigados a defender todas elas. Há uma tentação frequente de tratar o que fomos como uma dívida ou como uma prova: ora nos orgulhamos demais, ora nos envergonhamos demais. As duas atitudes pressupõem que uma versão antiga tenha autoridade sobre a presente. Talvez ela tenha apenas o direito de ter existido.',
+            pt: 'Se a memória se reescreve, a identidade também não é um bloco fechado. Ela é antes uma narrativa cosida com restos de retornos, com versões de nós que já não assinam o que escreveram. Não estamos obrigados a defender todas elas. Há uma tentação frequente de tratar o que fomos como uma dívida ou como uma prova: ora nos orgulhamos demais, ora nos envergonhamos demais. As duas atitudes pressupõem que uma versão antiga tenha autoridade sobre a presente. Talvez ela tenha apenas o direito de ter existido.',
             fr: 'Si la mémoire se réécrit, l’identité n’est pas davantage un bloc fermé. Elle est plutôt un récit cousu de restes de retours, avec des versions de nous qui ne signent plus ce qu’elles ont écrit. Nous ne sommes pas tenus de les défendre toutes. Il y a une tentation fréquente de traiter ce que nous avons été comme une dette ou comme une preuve : tantôt nous en sommes trop fiers, tantôt trop honteux. L’une et l’autre supposent qu’une ancienne version ait autorité sur la présente. Peut-être a-t-elle seulement le droit d’avoir existé.',
           },
         },
@@ -253,7 +253,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Voltei a uma rua que não tinha mudado tanto quanto eu esperava. A fachada continuava com a mesma cor, mas o passeio tinha uma inclinação diferente da que eu recordava, ou talvez o meu corpo é que tivesse mudado de altura. Antes de eu saber dizer qual era a porta, os pés já tinham abrandado. Este reconhecimento não comparece como uma lembrança com data; comparece como uma certeza muda, difícil de argumentar. É estranho voltar a um lugar que nos reconhece mais depressa do que nós o reconhecemos.',
+            pt: 'Voltei a uma rua que não tinha mudado tanto quanto eu esperava. A fachada continuava com a mesma cor, mas o passeio tinha uma inclinação diferente da que eu recordava, ou talvez o meu corpo é que tivesse mudado de altura. Antes de eu saber dizer qual era a porta, os pés já tinham desacelerado. Este reconhecimento não comparece como uma lembrança com data; comparece como uma certeza muda, difícil de argumentar. É estranho voltar a um lugar que nos reconhece mais depressa do que nós o reconhecemos.',
             fr: 'Je suis revenu dans une rue qui n’avait pas changé autant que je l’attendais. La façade avait gardé sa couleur, mais le trottoir avait une pente différente de celle dont je me souvenais, ou peut-être était-ce mon corps qui avait changé de taille. Avant que je puisse dire quelle était la porte, mes pas avaient déjà ralenti. Cette reconnaissance ne se présente pas comme un souvenir daté ; elle se présente comme une certitude muette, difficile à argumenter. Il est étrange de revenir dans un lieu qui nous reconnaît plus vite que nous ne le reconnaissons.',
           },
         },
@@ -261,14 +261,14 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Um cheiro de tinta, o som de uma persiana, a altura de um corrimão: estes detalhes não chegam como frases, mas alteram imediatamente o modo como estamos ali. É por eles que voltamos, muito antes de evocar pessoas ou conversas. A memória não funciona como um arquivo que se abre e se fecha; funciona mais como uma capacidade de ser atingido de novo por aquilo que já nos atingiu. Isso explica por que razão uma visita pode desfazer anos de descrição: o que era uma ideia sobre o passado passa a ter peso, temperatura e resistência.',
+            pt: 'Um cheiro de tinta, o som de uma persiana, a altura de um corrimão: estes detalhes não chegam como frases, mas alteram imediatamente o modo como estamos ali. É por eles que voltamos, muito antes de evocar pessoas ou conversas. A memória não funciona como um arquivo que se abre e se fecha; funciona mais como uma capacidade de ser atingido de novo por aquilo que já nos atingiu. Isso explica por que uma visita pode desfazer anos de descrição: o que era uma ideia sobre o passado passa a ter peso, temperatura e resistência.',
             fr: 'Une odeur de peinture, le bruit d’un store, la hauteur d’une rampe : ces détails n’arrivent pas comme des phrases, mais modifient aussitôt notre manière d’être là. C’est par eux que nous revenons, bien avant d’évoquer des personnes ou des conversations. La mémoire ne fonctionne pas comme une archive qu’on ouvre et qu’on referme ; elle ressemble plutôt à la capacité d’être touché à nouveau par ce qui nous a déjà touchés. Cela explique pourquoi une visite peut défaire des années de description : ce qui était une idée sur le passé se met à avoir un poids, une température et une résistance.',
           },
         },
         {
           type: 'p',
           text: {
-            pt: 'Voltar também mostra o que mudou, e essa parte é menos confortável. O lugar continua, mas já não é o mesmo porque nós não somos os mesmos; acrescentámos camadas que o olhar antigo não previa. A memória não se limita a conservar: ela reescreve-se cada vez que a usamos. A continuidade que imaginamos é mais modesta do que supomos — não um fio intacto, mas um gesto repetido de reconhecimento. Ainda assim, esse gesto basta para que uma vida se conte como uma vida.',
+            pt: 'Voltar também mostra o que mudou, e essa parte é menos confortável. O lugar continua, mas já não é o mesmo porque nós não somos os mesmos; acrescentamos camadas que o olhar antigo não previa. A memória não se limita a conservar: ela se reescreve cada vez que a usamos. A continuidade que imaginamos é mais modesta do que supomos — não um fio intacto, mas um gesto repetido de reconhecimento. Ainda assim, esse gesto basta para que uma vida se conte como uma vida.',
             fr: 'Revenir montre aussi ce qui a changé, et cette partie est moins confortable. Le lieu demeure, mais il n’est plus le même parce que nous ne sommes plus les mêmes ; nous avons ajouté des couches que l’ancien regard ne prévoyait pas. La mémoire ne se contente pas de conserver : elle se réécrit chaque fois que nous l’utilisons. La continuité que nous imaginons est plus modeste que nous ne le pensons — non pas un fil intact, mais un geste répété de reconnaissance. Ce geste suffit pourtant à ce qu’une vie se raconte comme une vie.',
           },
         },
@@ -276,7 +276,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Se a memória se reescreve, a identidade também não é um bloco fechado. Ela é antes uma narrativa cosida com restos de regressos, com versões de nós que já não assinam o que escreveram. Não estamos obrigados a defender todas elas. Há uma tentação frequente de tratar o que fomos como uma dívida ou como uma prova: ora nos orgulhamos demais, ora nos envergonhamos demais. As duas atitudes pressupõem que uma versão antiga tenha autoridade sobre a presente. Talvez ela tenha apenas o direito de ter existido.',
+            pt: 'Se a memória se reescreve, a identidade também não é um bloco fechado. Ela é antes uma narrativa cosida com restos de retornos, com versões de nós que já não assinam o que escreveram. Não estamos obrigados a defender todas elas. Há uma tentação frequente de tratar o que fomos como uma dívida ou como uma prova: ora nos orgulhamos demais, ora nos envergonhamos demais. As duas atitudes pressupõem que uma versão antiga tenha autoridade sobre a presente. Talvez ela tenha apenas o direito de ter existido.',
             fr: 'Si la mémoire se réécrit, l’identité n’est pas davantage un bloc fermé. Elle est plutôt un récit cousu de restes de retours, avec des versions de nous qui ne signent plus ce qu’elles ont écrit. Nous ne sommes pas tenus de les défendre toutes. Il y a une tentation fréquente de traiter ce que nous avons été comme une dette ou comme une preuve : tantôt nous en sommes trop fiers, tantôt trop honteux. L’une et l’autre supposent qu’une ancienne version ait autorité sur la présente. Peut-être a-t-elle seulement le droit d’avoir existé.',
           },
         },
@@ -310,7 +310,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Estar sozinho é uma circunstância; a solidão é a relação que estabelecemos com ela. Esta distinção não é uma subtileza para usar em conversa: muda o modo como se atravessa uma tarde. Numa sala cheia, podemos estar rodeados e ainda assim sentir que ninguém nos ouve. Num caminho sem ninguém, podemos sentir a presença nítida de alguém que não está. A solidão não se mede pelo número de corpos por perto. Mede-se pela distância entre o que gostaríamos de ser ouvidos e o que conseguimos mostrar.',
+            pt: 'Estar sozinho é uma circunstância; a solidão é a relação que estabelecemos com ela. Esta distinção não é uma subtileza para usar em conversa: muda o modo como se atravessa uma tarde. Numa sala cheia, podemos estar rodeados e ainda assim sentir que ninguém nos ouve. Num caminho sem ninguém, podemos sentir a presença nítida de alguém que não está. A solidão não se mede pelo número de corpos por perto. Mede-se pela distância entre o quanto gostaríamos de ser ouvidos e o que conseguimos mostrar.',
             fr: 'Être seul est une circonstance ; la solitude est la relation que nous entretenons avec elle. Cette distinction n’est pas une subtilité destinée à briller en conversation : elle change la manière de traverser un après-midi. Dans une pièce pleine, on peut être entouré et pourtant sentir que personne n’entend. Sur un chemin désert, on peut ressentir la présence nette de quelqu’un qui n’est pas là. La solitude ne se mesure pas au nombre de corps alentour. Elle se mesure à la distance entre ce que nous aimerions être entendus et ce que nous parvenons à montrer.',
           },
         },
@@ -325,7 +325,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Nas relações, pedimos frequentemente mais do que companhia: pedimos confirmação. Queremos que alguém nos veja de determinada maneira para que essa maneira se torne sólida. Quando a confirmação falha, o vazio parece maior do que a ausência real. Não é uma questão de culpa de ninguém. É antes o efeito de uma dependência discreta: usamos o olhar do outro como se fosse um espelho que devia estar sempre limpo. Há uma certa dignidade em admitir que esse espelho não pode fazer todo o trabalho.',
+            pt: 'Nas relações, pedimos frequentemente mais do que companhia: pedimos confirmação. Queremos que alguém nos veja de determinada maneira para que essa maneira se torne sólida. Quando a confirmação falha, o vazio parece maior do que a ausência real. Não é culpa de ninguém. É antes o efeito de uma dependência discreta: usamos o olhar do outro como se fosse um espelho que devia estar sempre limpo. Há uma certa dignidade em admitir que esse espelho não pode fazer todo o trabalho.',
             fr: 'Dans les relations, nous demandons souvent plus que de la compagnie : nous demandons confirmation. Nous voulons que quelqu’un nous voie d’une certaine manière pour que cette manière devienne solide. Lorsque la confirmation manque, le vide paraît plus grand que l’absence réelle. Ce n’est la faute de personne. C’est plutôt l’effet d’une dépendance discrète : nous utilisons le regard de l’autre comme un miroir qui devrait toujours être propre. Il y a une certaine dignité à admettre que ce miroir ne peut pas faire tout le travail.',
           },
         },
@@ -349,7 +349,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Estar sozinho é uma circunstância; a solidão é a relação que estabelecemos com ela. Esta distinção não é uma subtileza para usar em conversa: muda o modo como se atravessa uma tarde. Numa sala cheia, podemos estar rodeados e ainda assim sentir que ninguém nos ouve. Num caminho sem ninguém, podemos sentir a presença nítida de alguém que não está. A solidão não se mede pelo número de corpos por perto. Mede-se pela distância entre o que gostaríamos de ser ouvidos e o que conseguimos mostrar.',
+            pt: 'Estar sozinho é uma circunstância; a solidão é a relação que estabelecemos com ela. Esta distinção não é uma subtileza para usar em conversa: muda o modo como se atravessa uma tarde. Numa sala cheia, podemos estar rodeados e ainda assim sentir que ninguém nos ouve. Num caminho sem ninguém, podemos sentir a presença nítida de alguém que não está. A solidão não se mede pelo número de corpos por perto. Mede-se pela distância entre o quanto gostaríamos de ser ouvidos e o que conseguimos mostrar.',
             fr: 'Être seul est une circonstance ; la solitude est la relation que nous entretenons avec elle. Cette distinction n’est pas une subtilité destinée à briller en conversation : elle change la manière de traverser un après-midi. Dans une pièce pleine, on peut être entouré et pourtant sentir que personne n’entend. Sur un chemin désert, on peut ressentir la présence nette de quelqu’un qui n’est pas là. La solitude ne se mesure pas au nombre de corps alentour. Elle se mesure à la distance entre ce que nous aimerions être entendus et ce que nous parvenons à montrer.',
           },
         },
@@ -364,7 +364,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Nas relações, pedimos frequentemente mais do que companhia: pedimos confirmação. Queremos que alguém nos veja de determinada maneira para que essa maneira se torne sólida. Quando a confirmação falha, o vazio parece maior do que a ausência real. Não é uma questão de culpa de ninguém. É antes o efeito de uma dependência discreta: usamos o olhar do outro como se fosse um espelho que devia estar sempre limpo. Há uma certa dignidade em admitir que esse espelho não pode fazer todo o trabalho.',
+            pt: 'Nas relações, pedimos frequentemente mais do que companhia: pedimos confirmação. Queremos que alguém nos veja de determinada maneira para que essa maneira se torne sólida. Quando a confirmação falha, o vazio parece maior do que a ausência real. Não é culpa de ninguém. É antes o efeito de uma dependência discreta: usamos o olhar do outro como se fosse um espelho que devia estar sempre limpo. Há uma certa dignidade em admitir que esse espelho não pode fazer todo o trabalho.',
             fr: 'Dans les relations, nous demandons souvent plus que de la compagnie : nous demandons confirmation. Nous voulons que quelqu’un nous voie d’une certaine manière pour que cette manière devienne solide. Lorsque la confirmation manque, le vide paraît plus grand que l’absence réelle. Ce n’est la faute de personne. C’est plutôt l’effet d’une dépendance discrète : nous utilisons le regard de l’autre comme un miroir qui devrait toujours être propre. Il y a une certaine dignité à admettre que ce miroir ne peut pas faire tout le travail.',
           },
         },
@@ -415,7 +415,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Muito do que somos não foi escolhido. A língua em que pensamos, a casa onde ouvimos falar pela primeira vez, o tempo em que nascemos, o humor de uma segunda-feira chuvosa: nada disso veio de uma decisão. A liberdade, se quiseremos usar a palavra sem exagero, talvez esteja na maneira de assentir ao que nos é dado. Assentir não é aprovar. É reconhecer que certas coisas estão antes de nós e que negá-las não as remove. Uma vida inteiramente autoral é uma ficção reconfortante.',
+            pt: 'Muito do que somos não foi escolhido. A língua em que pensamos, a casa onde ouvimos falar pela primeira vez, o tempo em que nascemos, o humor de uma segunda-feira chuvosa: nada disso veio de uma decisão. A liberdade, se quisermos usar a palavra sem exagero, talvez esteja na maneira de assentir ao que nos é dado. Assentir não é aprovar. É reconhecer que certas coisas estão antes de nós e que negá-las não as remove. Uma vida inteiramente autoral é uma ficção reconfortante.',
             fr: 'Beaucoup de ce que nous sommes n’a pas été choisi. La langue dans laquelle nous pensons, la maison où nous avons entendu parler pour la première fois, l’époque où nous sommes nés, l’humeur d’un lundi pluvieux : rien de cela ne vient d’une décision. La liberté, si nous voulons employer le mot sans excès, se logerait peut-être dans la manière d’assentir à ce qui nous est donné. Assentir n’est pas approuver. C’est reconnaître que certaines choses nous précèdent et que les nier ne les efface pas. Une vie entièrement écrite par nous est une fiction réconfortante.',
           },
         },
@@ -454,7 +454,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Muito do que somos não foi escolhido. A língua em que pensamos, a casa onde ouvimos falar pela primeira vez, o tempo em que nascemos, o humor de uma segunda-feira chuvosa: nada disso veio de uma decisão. A liberdade, se quiseremos usar a palavra sem exagero, talvez esteja na maneira de assentir ao que nos é dado. Assentir não é aprovar. É reconhecer que certas coisas estão antes de nós e que negá-las não as remove. Uma vida inteiramente autoral é uma ficção reconfortante.',
+            pt: 'Muito do que somos não foi escolhido. A língua em que pensamos, a casa onde ouvimos falar pela primeira vez, o tempo em que nascemos, o humor de uma segunda-feira chuvosa: nada disso veio de uma decisão. A liberdade, se quisermos usar a palavra sem exagero, talvez esteja na maneira de assentir ao que nos é dado. Assentir não é aprovar. É reconhecer que certas coisas estão antes de nós e que negá-las não as remove. Uma vida inteiramente autoral é uma ficção reconfortante.',
             fr: 'Beaucoup de ce que nous sommes n’a pas été choisi. La langue dans laquelle nous pensons, la maison où nous avons entendu parler pour la première fois, l’époque où nous sommes nés, l’humeur d’un lundi pluvieux : rien de cela ne vient d’une décision. La liberté, si nous voulons employer le mot sans excès, se logerait peut-être dans la manière d’assentir à ce qui nous est donné. Assentir n’est pas approuver. C’est reconnaître que certaines choses nous précèdent et que les nier ne les efface pas. Une vie entièrement écrite par nous est une fiction réconfortante.',
           },
         },
@@ -503,7 +503,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Esperar é uma postura antes de ser uma emoção. O corpo fica disponível, o olhar volta para o mesmo ponto, e o pensamento ensaia desfechos como quem ensaia uma conversa difícil. Esperança e medo partilham esta sala. Diferem sobretudo naquilo que tratam como real: uma olha para o que ainda não aconteceu como se pudesse acontecer, o outro como se já tivesse acontecido. Nenhuma das duas sabe como termina a espera.',
+            pt: 'Esperar é uma postura antes de ser uma emoção. O corpo fica disponível, o olhar volta para o mesmo ponto, e o pensamento ensaia desfechos como quem ensaia uma conversa difícil. Esperança e medo compartilham esta sala. Diferem sobretudo naquilo que tratam como real: uma olha para o que ainda não aconteceu como se pudesse acontecer, o outro como se já tivesse acontecido. Nenhum dos dois sabe como termina a espera.',
             fr: 'Attendre est une posture avant d’être une émotion. Le corps reste disponible, le regard revient au même point, et la pensée répète des scénarios comme on répète une conversation difficile. L’espoir et la peur partagent cette salle. Elles diffèrent surtout par ce qu’elles traitent comme réel : l’un regarde ce qui n’est pas encore arrivé comme si cela pouvait arriver, l’autre comme si c’était déjà arrivé. Aucune des deux ne sait comment l’attente se terminera.',
           },
         },
@@ -511,7 +511,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'A esperança não é uma previsão. É uma disposição para continuar orientado para o que ainda não é visível, mesmo quando nada garante que isso apareça. O medo faz o trabalho inverso: estreita o campo até uma única imagem ameaçadora e trata todas as outras como distração. Ambas são formas de atenção, e por isso ambas cansam. Dizer isto não é escolher uma delas por princípio. É apenas notar que aquilo que chamamos de caráter, em certos dias, pode ser o efeito de uma hora passada à espera.',
+            pt: 'A esperança não é uma previsão. É uma disposição para continuar orientada para o que ainda não é visível, mesmo quando nada garante que isso apareça. O medo faz o trabalho inverso: estreita o campo até uma única imagem ameaçadora e trata todas as outras como distração. Ambas são formas de atenção, e por isso ambas cansam. Dizer isto não é escolher uma delas por princípio. É apenas notar que aquilo que chamamos de caráter, em certos dias, pode ser o efeito de uma hora passada à espera.',
             fr: 'L’espoir n’est pas une prévision. C’est une disposition à rester tourné vers ce qui n’est pas encore visible, même lorsque rien ne garantit que cela apparaîtra. La peur fait le travail inverse : elle rétrécit le champ jusqu’à une seule image menaçante et traite toutes les autres comme des distractions. Ce sont deux formes d’attention, et c’est pourquoi elles fatiguent toutes deux. Dire cela ne revient pas à choisir l’une par principe. C’est seulement remarquer que ce que nous appelons notre caractère, certains jours, peut être l’effet d’une heure passée à attendre.',
           },
         },
@@ -542,7 +542,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'Esperar é uma postura antes de ser uma emoção. O corpo fica disponível, o olhar volta para o mesmo ponto, e o pensamento ensaia desfechos como quem ensaia uma conversa difícil. Esperança e medo partilham esta sala. Diferem sobretudo naquilo que tratam como real: uma olha para o que ainda não aconteceu como se pudesse acontecer, o outro como se já tivesse acontecido. Nenhuma das duas sabe como termina a espera.',
+            pt: 'Esperar é uma postura antes de ser uma emoção. O corpo fica disponível, o olhar volta para o mesmo ponto, e o pensamento ensaia desfechos como quem ensaia uma conversa difícil. Esperança e medo compartilham esta sala. Diferem sobretudo naquilo que tratam como real: uma olha para o que ainda não aconteceu como se pudesse acontecer, o outro como se já tivesse acontecido. Nenhum dos dois sabe como termina a espera.',
             fr: 'Attendre est une posture avant d’être une émotion. Le corps reste disponible, le regard revient au même point, et la pensée répète des scénarios comme on répète une conversation difficile. L’espoir et la peur partagent cette salle. Elles diffèrent surtout par ce qu’elles traitent comme réel : l’un regarde ce qui n’est pas encore arrivé comme si cela pouvait arriver, l’autre comme si c’était déjà arrivé. Aucune des deux ne sait comment l’attente se terminera.',
           },
         },
@@ -550,7 +550,7 @@ export const reflections: Reflection[] = [
         {
           type: 'p',
           text: {
-            pt: 'A esperança não é uma previsão. É uma disposição para continuar orientado para o que ainda não é visível, mesmo quando nada garante que isso apareça. O medo faz o trabalho inverso: estreita o campo até uma única imagem ameaçadora e trata todas as outras como distração. Ambas são formas de atenção, e por isso ambas cansam. Dizer isto não é escolher uma delas por princípio. É apenas notar que aquilo que chamamos de caráter, em certos dias, pode ser o efeito de uma hora passada à espera.',
+            pt: 'A esperança não é uma previsão. É uma disposição para continuar orientada para o que ainda não é visível, mesmo quando nada garante que isso apareça. O medo faz o trabalho inverso: estreita o campo até uma única imagem ameaçadora e trata todas as outras como distração. Ambas são formas de atenção, e por isso ambas cansam. Dizer isto não é escolher uma delas por princípio. É apenas notar que aquilo que chamamos de caráter, em certos dias, pode ser o efeito de uma hora passada à espera.',
             fr: 'L’espoir n’est pas une prévision. C’est une disposition à rester tourné vers ce qui n’est pas encore visible, même lorsque rien ne garantit que cela apparaîtra. La peur fait le travail inverse : elle rétrécit le champ jusqu’à une seule image menaçante et traite toutes les autres comme des distractions. Ce sont deux formes d’attention, et c’est pourquoi elles fatiguent toutes deux. Dire cela ne revient pas à choisir l’une par principe. C’est seulement remarquer que ce que nous appelons notre caractère, certains jours, peut être l’effet d’une heure passée à attendre.',
           },
         },
