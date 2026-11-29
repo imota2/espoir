@@ -1,44 +1,103 @@
-import { useI18n } from '../i18n';
+import { Link } from 'react-router-dom';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { legalDocs, useI18n, type LegalPage } from '../i18n';
 import { useMeta } from '../hooks/useMeta';
 import { PageHead } from '../components/Ui';
 
-export default function Legal({ page }: { page: 'privacy' | 'terms' }) {
-  const { t } = useI18n();
-  const isPrivacy = page === 'privacy';
-  useMeta(isPrivacy ? t.legal.privacyTitle : t.legal.termsTitle, isPrivacy ? t.legal.privacyIntro : t.legal.termsIntro);
+function number(index: number): string {
+  return String(index + 1).padStart(2, '0');
+}
 
-  const sections = isPrivacy
-    ? [
-        { title: t.legal.dataLocal, text: t.legal.dataLocalText },
-        { title: t.legal.dataAccount, text: t.legal.dataAccountText },
-        { title: t.legal.dataThird, text: t.legal.dataThirdText },
-        { title: t.legal.rights, text: t.legal.rightsText },
-        { title: t.legal.cookies, text: t.legal.cookiesText },
-      ]
-    : [
-        { title: t.legal.terms1, text: t.legal.terms1Text },
-        { title: t.legal.terms2, text: t.legal.terms2Text },
-        { title: t.legal.terms3, text: t.legal.terms3Text },
-        { title: t.legal.terms4, text: t.legal.terms4Text },
-      ];
+export default function Legal({ page }: { page: LegalPage }) {
+  const { locale } = useI18n();
+  const doc = legalDocs[locale][page];
+  useMeta(doc.title, doc.intro);
+
+  // HashRouter owns the URL hash, so in-page navigation uses buttons, not #anchors.
+  const goTo = (id: string) => {
+    const section = document.getElementById(id);
+    if (!section) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    section.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+    document.getElementById(`${id}-title`)?.focus({ preventScroll: true });
+  };
 
   return (
-    <main className="inner-page">
-      <PageHead
-        label={isPrivacy ? t.legal.privacyLabel : t.legal.termsLabel}
-        title={isPrivacy ? t.legal.privacyTitle : t.legal.termsTitle}
-        lead={isPrivacy ? t.legal.privacyIntro : t.legal.termsIntro}
-      >
-        <p className="eyebrow">{t.legal.updated}</p>
+    <main className="inner-page legal-page">
+      <PageHead label={doc.label} title={doc.title} lead={doc.intro}>
+        <p className="eyebrow">{doc.updated}</p>
       </PageHead>
+
+      <section className="legal-summary" aria-labelledby="legal-summary-title">
+        <h2 id="legal-summary-title">{doc.summaryTitle}</h2>
+        <ul>
+          {doc.summary.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </section>
+
+      <nav className="legal-toc" aria-label={doc.tocTitle}>
+        <h2>{doc.tocTitle}</h2>
+        <ol>
+          {doc.sections.map((section, index) => (
+            <li key={section.id}>
+              <button type="button" onClick={() => goTo(section.id)}>
+                <span aria-hidden="true">{number(index)}</span>
+                {section.title}
+              </button>
+            </li>
+          ))}
+        </ol>
+      </nav>
+
       <div className="legal-doc">
-        {sections.map((section) => (
-          <section key={section.title}>
-            <h2>{section.title}</h2>
-            <p>{section.text}</p>
+        {doc.sections.map((section, index) => (
+          <section className="legal-section" id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
+            <span className="legal-section-number" aria-hidden="true">{number(index)}</span>
+            <div className="legal-section-body">
+              <h2 id={`${section.id}-title`} tabIndex={-1}>{section.title}</h2>
+              {section.paragraphs.map((paragraph, paragraphIndex) => (
+                <p key={paragraphIndex}>{paragraph}</p>
+              ))}
+              {section.items ? (
+                <ul className="legal-list">
+                  {section.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ) : null}
+            </div>
           </section>
         ))}
       </div>
+
+      <section className="legal-references" aria-labelledby="legal-references-title">
+        <h2 id="legal-references-title">{doc.referencesTitle}</h2>
+        <ul>
+          {doc.references.map((reference) => (
+            <li key={reference.url}>
+              <a href={reference.url} target="_blank" rel="noopener noreferrer">
+                {reference.label} <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="legal-related" aria-labelledby="legal-related-title">
+        <h2 id="legal-related-title">{doc.relatedTitle}</h2>
+        <ul>
+          {doc.related.map((link) => (
+            <li key={link.to}>
+              <Link to={link.to}>
+                {link.label} <ArrowRight size={14} aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p>{doc.closing}</p>
+      </section>
     </main>
   );
 }

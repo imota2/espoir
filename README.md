@@ -52,6 +52,10 @@ Cada texto é um bloco tipado (`p`, `h2` ou `note`) com as duas versões linguí
 - Ao entrar numa conta, entradas locais antigas podem ser importadas para a conta de forma explícita.
 - As páginas `/conta` e `/preferencias` permitem alterar idioma, modo de leitura e excluir os registos.
 
+### Informações legais
+
+As páginas `/privacidade` e `/termos` são documentos estruturados e bilíngues, mantidos em `src/i18n/legalDocs.ts` (com testes de paridade PT/FR em `src/i18n/legalDocs.test.ts`). Cada documento tem resumo, índice navegável, seções numeradas e referências oficiais. A política de privacidade cobre dados locais e na nuvem, bases legais (LGPD/RGPD), cookies, terceiros, retenção, direitos do titular e transferências. Os termos cobrem aceitação, natureza editorial, uso permitido, conta opcional, diário, disponibilidade e responsabilidade. O texto descreve apenas recursos existentes — por exemplo, ainda não há exclusão de conta na interface.
+
 ## Arte e imagens
 
 As fotografias são referências externas do Unsplash, com tratamento em preto e branco. Os Endereços e descrições estão centralizados em `src/content/imagery.ts`; cada entrada usa uma imagem diferente. Para usar fotografias próprias, troque os IDs por arquivos em `public/images/` e ajuste `imageSrc()`. Tipos vêm do Google Fonts (Cormorant Garamond, DM Sans, IBM Plex Mono).

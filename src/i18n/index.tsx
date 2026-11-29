@@ -2,6 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { copy } from './translations';
 import { isLocale, type Locale } from './types';
 
+export { legalDocs, type LegalPage } from './legalDocs';
+
 interface I18nValue {
   locale: Locale;
   setLocale: (locale: Locale) => void;

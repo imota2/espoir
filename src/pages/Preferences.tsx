@@ -206,7 +206,7 @@ export default function Preferences() {
           <div className="preferences-row">
             <div>
               <h3>{t.diary.exportData}</h3>
-              <p>{t.legal.rightsText}</p>
+              <p>{t.preferences.exportHint}</p>
             </div>
             <button className="btn btn--small" type="button" disabled={!entries.length} onClick={() => downloadJson('espoir-diario.json', entries)}>
               <Download size={14} aria-hidden="true" /> {t.common.download}
@@ -215,7 +215,7 @@ export default function Preferences() {
           <div className="preferences-row">
             <div>
               <h3>{t.preferences.deleteLocalData}</h3>
-              <p>{t.legal.rightsText}</p>
+              <p>{t.preferences.deleteHint}</p>
             </div>
             <button className="btn btn--small btn--danger" type="button" onClick={() => setConfirmOpen(true)} disabled={busy}>
               <Trash2 size={14} aria-hidden="true" /> {t.common.remove}
