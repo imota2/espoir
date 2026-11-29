@@ -4,18 +4,6 @@ Um espaço independente de leitura, reflexão e autoconhecimento, em **portuguê
 
 O projeto é uma publicação editorial — não é clínica, consultório, serviço de emergência nem serviço de saúde. Os textos não oferecem diagnóstico, tratamento ou acompanhamento psicológico.
 
-## Executar
-
-Requisitos: Node.js 20+ e npm.
-
-```bash
-npm install
-npm run dev        # http://localhost:5173
-npm run build      # type-check + build de produção
-npm run typecheck  # apenas TypeScript
-npm test           # testes unitários (Vitest)
-npm run preview    # serve o build
-```
 
 Sem variáveis de ambiente, o site funciona por completo no **modo local**: diário, favoritos, anotações e preferências ficam no `localStorage` deste navegador. Com Supabase configurado, é possível criar conta, entrar e sincronizar diário e favoritos.
 
@@ -63,24 +51,6 @@ Cada texto é um bloco tipado (`p`, `h2` ou `note`) com as duas versões linguí
 - O diário pode ser pesquisado, filtrado por categoria/período/favoritos, exportado em JSON e esvaziado com confirmação. Há exclusão individual e visualização de entradas isoladas.
 - Ao entrar numa conta, entradas locais antigas podem ser importadas para a conta de forma explícita.
 - As páginas `/conta` e `/preferencias` permitem alterar idioma, modo de leitura e excluir os registos.
-
-## Configurar Supabase (opcional)
-
-1. Crie um projeto no Supabase.
-2. Execute `supabase/schema.sql` no SQL Editor do projeto. Isso cria `diary_entries`, `favorites`, índices, gatilho de `updated_at` e todas as políticas RLS.
-3. Em Authentication → URL Configuration, adicione `http://localhost:5173/conta` às URLs de redirecionamento permitidas.
-4. Copie `.env.example` para `.env.local` e preencha:
-
-```env
-VITE_SUPABASE_URL=https://SEU_PROJECT.supabase.co
-VITE_SUPABASE_ANON_KEY=sua-chave-publica-anon-ou-publishable
-VITE_GOOGLE_CLIENT_ID=SEU_CLIENT_ID.apps.googleusercontent.com
-```
-
-5. **Login com Google via Google Identity Services (opcional):** no Google Cloud Console, crie um OAuth Client do tipo *Aplicação Web*. Em **Authorized JavaScript origins**, adicione a origem do site (por exemplo `http://localhost:5173`). Em **Authorized redirect URIs**, mantenha o callback do projeto `https://SEU_PROJECT.supabase.co/auth/v1/callback`, exigido pelo painel do Supabase. Copie o **Client ID** e o **Client Secret** para Authentication → Providers → Google no Supabase, ative o fornecedor e **deixe “Skip nonce check” desativado**. O Client ID público também vai para `VITE_GOOGLE_CLIENT_ID`; o Client Secret nunca entra no frontend.
-6. Reinicie `npm run dev`. A página `/conta` passa a mostrar registo, início de sessão, recuperação de senha e o botão oficial do Google, que devolve um ID token diretamente ao site sem redirecionar para o domínio do Supabase.
-
-**Nunca** coloque a chave `service_role` num arquivo `.env` usado pelo frontend. A chave pública é publica por design; a segurança vem das políticas RLS. Se o Supabase não estiver configurado, a interface informa que as contas não estão disponíveis — nunca finge que estão.
 
 ## Arte e imagens
 
