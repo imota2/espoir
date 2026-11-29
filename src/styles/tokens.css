@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+
+  --ink: #0d0e10;
+  --ink-raised: #121417;
+  --ink-soft: #171a1c;
+  --graphite: #1d2124;
+  --stone: #343a3c;
+  --stone-light: #4a5254;
+  --line: #282e30;
+  --line-strong: #3c4446;
+
+  --ivory: #e9e5dc;
+  --text: #d2d0c9;
+  --muted: #9ba2a2;
+  --faint: #6f7779;
+  --accent: #a7b8ae;
+  --accent-dim: rgba(167, 184, 174, 0.12);
+
+  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --t-xxs: 9px;
+  --t-xs: 10px;
+  --t-sm: 11px;
+  --t-md: 13px;
+  --t-lg: 16px;
+  --t-xl: clamp(20px, 2.1vw, 28px);
+  --t-2xl: clamp(32px, 3.6vw, 48px);
+  --t-3xl: clamp(44px, 5.6vw, 76px);
+  --t-hero: clamp(58px, 8.2vw, 126px);
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  --gutter: clamp(20px, 6vw, 88px);
+  --content: 1440px;
+  --measure: 68ch;
+  --radius: 2px;
+  --header-h: 78px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
