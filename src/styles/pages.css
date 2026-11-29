@@ -298,7 +298,7 @@
 
 .principle {
   display: grid;
-  grid-template-columns: 62px 260px minmax(0, 1fr);
+  grid-template-columns: minmax(180px, 260px) minmax(0, 1fr);
   gap: var(--s-5);
   padding: var(--s-5) 0;
   border-top: 1px solid var(--line);
@@ -306,12 +306,6 @@
 
 .principle:last-child {
   border-bottom: 1px solid var(--line);
-}
-
-.principle .num {
-  font-family: var(--mono);
-  font-size: var(--t-xxs);
-  color: var(--faint);
 }
 
 .principle h3 {
@@ -346,19 +340,12 @@
   border-color: var(--accent);
 }
 
-.start-link .num {
-  font-family: var(--mono);
-  font-size: var(--t-xxs);
-  color: var(--faint);
-  margin-bottom: auto;
-}
-
 .start-link strong {
   font-family: var(--serif);
   font-weight: 400;
   font-size: clamp(22px, 2.2vw, 32px);
   color: var(--ivory);
-  margin: var(--s-5) 0 var(--s-2);
+  margin: auto 0 var(--s-2);
 }
 
 .start-link svg {
@@ -706,15 +693,9 @@
 
 .tool-head {
   display: grid;
-  grid-template-columns: 60px minmax(0, 1fr) minmax(0, 0.8fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
   gap: var(--s-5);
   margin-bottom: var(--s-5);
-}
-
-.tool-head .num {
-  font-family: var(--mono);
-  font-size: var(--t-xxs);
-  color: var(--faint);
 }
 
 .tool-head h2 {
@@ -783,19 +764,11 @@
 /* About & legal */
 .about-section {
   display: grid;
-  grid-template-columns: 190px minmax(0, 1fr);
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
   gap: var(--s-6);
   max-width: 1100px;
   padding: var(--s-6) 0;
   border-top: 1px solid var(--line);
-}
-
-.about-section .num {
-  font-family: var(--mono);
-  font-size: var(--t-xxs);
-  color: var(--faint);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 .about-section h2 {
@@ -1088,11 +1061,7 @@
   }
 
   .principle {
-    grid-template-columns: 40px 1fr;
-  }
-
-  .principle p {
-    grid-column: 2;
+    grid-template-columns: 1fr;
   }
 
   .start-grid,
@@ -1144,11 +1113,7 @@
   }
 
   .tool-head {
-    grid-template-columns: 40px 1fr;
-  }
-
-  .tool-head p {
-    grid-column: 2;
+    grid-template-columns: 1fr;
   }
 
   .tool-body {
@@ -1221,18 +1186,15 @@
   }
 
   .index-row {
-    grid-template-columns: 36px minmax(0, 1fr) 18px;
+    grid-template-columns: minmax(0, 1fr) 18px;
     gap: 8px;
     padding: var(--s-4) 0;
   }
 
   .index-row .row-date,
-  .index-row p {
-    grid-column: 2;
-  }
-
+  .index-row p,
   .index-row .row-meta {
-    grid-column: 2;
+    grid-column: 1;
   }
 
   .index-row h3 {
@@ -1275,7 +1237,6 @@
     margin-left: 0;
   }
 
-  .tool-head .num,
   .tool-head p {
     grid-column: 1;
   }

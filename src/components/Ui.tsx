@@ -45,7 +45,6 @@ export function StatusLine({ message, tone }: { message: string; tone?: 'ok' | '
 }
 
 interface IndexRowProps {
-  index: string | number;
   meta: string;
   title: string;
   summary?: string;
@@ -54,10 +53,9 @@ interface IndexRowProps {
   compact?: boolean;
 }
 
-export function IndexRow({ index, meta, title, summary, date, to, compact }: IndexRowProps) {
+export function IndexRow({ meta, title, summary, date, to, compact }: IndexRowProps) {
   return (
     <Link to={to} className={`index-row${compact ? ' index-row--compact' : ''}`}>
-      <span className="row-number" aria-hidden="true">{String(index).padStart(2, '0')}</span>
       <span className="row-meta">{meta}</span>
       <div>
         <h3>{title}</h3>

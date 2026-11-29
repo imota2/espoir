@@ -153,10 +153,9 @@ export default function ArticleView({ entry, relatedHeading, readingHint }: Prop
       <div className="related-block">
         <h2>{relatedHeading}</h2>
         <div className="row-list">
-          {relatedEntries(entry).map((related, index) => (
+          {relatedEntries(entry).map((related) => (
             <IndexRow
               key={related.slug}
-              index={index + 1}
               meta={related.kind === 'library' ? t.libraryKinds[related.libraryKind] : related.kind === 'journal' ? t.formats[related.format] : t.nav.reflections}
               title={related.title[locale]}
               summary={related.summary[locale]}

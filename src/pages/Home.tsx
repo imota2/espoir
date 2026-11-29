@@ -41,15 +41,11 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <span className="hero-index" aria-hidden="true">{t.home.heroIndex}</span>
         <span className="hero-caption" aria-hidden="true">{t.home.heroCaption}</span>
       </section>
 
       <section className="intro" aria-labelledby="intro-title">
-        <div className="eyebrow">
-          <span>01</span>
-          {t.home.introLabel}
-        </div>
+        <div className="eyebrow">{t.home.introLabel}</div>
         <div className="intro-copy">
           <h2 id="intro-title">{t.home.introTitle}</h2>
           <p>{t.home.introText}</p>
@@ -63,11 +59,11 @@ export default function Home() {
       <section className="selection" aria-labelledby="selection-title">
         <div className="section-head">
           <h2 id="selection-title">{t.home.selectionTitle}</h2>
-          <span className="eyebrow">02 — {t.home.selectionLabel}</span>
+          <span className="eyebrow">{t.home.selectionLabel}</span>
         </div>
         <p className="eyebrow" style={{ marginBottom: 24 }}>{t.home.selectionNote}</p>
         <div className="selection-list">
-          {selected.map((entry, index) => (
+          {selected.map((entry) => (
             <Link key={entry.slug} to={entryHref(entry)} className="selection-item">
               <ImageFrame image={entry.image} className="selection-figure" sizes="(max-width: 680px) 92px, 210px" />
               <div className="selection-copy">
@@ -79,7 +75,7 @@ export default function Home() {
                 <p>{entry.summary[locale]}</p>
               </div>
               <span className="selection-side">
-                {String(index + 1).padStart(2, '0')} / {formatDate(entry.date, locale)}
+                {formatDate(entry.date, locale)}
                 <br />
                 {t.common.readMore}
               </span>
@@ -92,7 +88,7 @@ export default function Home() {
         <div className="editorial-inner">
           <ImageFrame image="editorial" className="editorial-figure" sizes="(max-width: 900px) 100vw, 50vw" />
           <div className="editorial-copy">
-            <span className="eyebrow">03 — {t.home.editorialLabel}</span>
+            <span className="eyebrow">{t.home.editorialLabel}</span>
             <h2 id="editorial-title">{t.home.editorialTitle}</h2>
             <p>{t.home.editorialText}</p>
             <blockquote>{t.home.editorialQuote}</blockquote>
@@ -106,20 +102,17 @@ export default function Home() {
       <section className="principles" aria-labelledby="principles-title">
         <div className="section-head">
           <h2 id="principles-title">{t.home.principlesTitle}</h2>
-          <span className="eyebrow">04 — {t.home.principlesLabel}</span>
+          <span className="eyebrow">{t.home.principlesLabel}</span>
         </div>
         <div className="principle">
-          <span className="num">01</span>
           <h3>{t.home.principle1Title}</h3>
           <p>{t.home.principle1Text}</p>
         </div>
         <div className="principle">
-          <span className="num">02</span>
           <h3>{t.home.principle2Title}</h3>
           <p>{t.home.principle2Text}</p>
         </div>
         <div className="principle">
-          <span className="num">03</span>
           <h3>{t.home.principle3Title}</h3>
           <p>{t.home.principle3Text}</p>
         </div>
@@ -128,21 +121,18 @@ export default function Home() {
       <section className="start-section" aria-labelledby="start-title">
         <div className="section-head">
           <h2 id="start-title">{t.home.startTitle}</h2>
-          <span className="eyebrow">05 — {t.home.startLabel}</span>
+          <span className="eyebrow">{t.home.startLabel}</span>
         </div>
         <div className="start-grid">
           <Link to="/diario" className="start-link">
-            <span className="num">01</span>
             <strong>{t.home.startDiary}</strong>
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
           <Link to="/recursos" className="start-link">
-            <span className="num">02</span>
             <strong>{t.home.startResources}</strong>
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
           <Link to="/biblioteca" className="start-link">
-            <span className="num">03</span>
             <strong>{t.home.startLibrary}</strong>
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>

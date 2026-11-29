@@ -52,7 +52,6 @@ export default function Resources() {
 
       <section className="tool-section" aria-labelledby="tool-daily">
         <div className="tool-head">
-          <span className="num">01</span>
           <h2 id="tool-daily">{t.resources.daily}</h2>
           <p>{t.resources.dailyIntro}</p>
         </div>
@@ -82,7 +81,6 @@ export default function Resources() {
 
       <section className="tool-section" aria-labelledby="tool-writing">
         <div className="tool-head">
-          <span className="num">02</span>
           <h2 id="tool-writing">{t.resources.writing}</h2>
           <p>{t.resources.writingIntro}</p>
         </div>
@@ -91,7 +89,7 @@ export default function Resources() {
           <div className="chip-row" style={{ margin: '12px 0 24px' }} role="group" aria-label={t.resources.choosePrompt}>
             {writingPrompts.map((_, index) => (
               <button key={index} type="button" className="chip" aria-pressed={promptIndex === index} onClick={() => setPromptIndex(index)}>
-                {String(index + 1).padStart(2, '0')}
+                {String.fromCharCode(65 + index)}
               </button>
             ))}
           </div>
@@ -119,7 +117,6 @@ export default function Resources() {
 
       <section className="tool-section" aria-labelledby="tool-timeline">
         <div className="tool-head">
-          <span className="num">03</span>
           <h2 id="tool-timeline">{t.resources.timeline}</h2>
           <p>{t.resources.timelineIntro}</p>
         </div>
@@ -143,7 +140,6 @@ export default function Resources() {
 
       <section className="tool-section" aria-labelledby="tool-notes">
         <div className="tool-head">
-          <span className="num">04</span>
           <h2 id="tool-notes">{t.resources.notes}</h2>
           <p>{t.resources.notesIntro}</p>
         </div>
@@ -179,16 +175,14 @@ export default function Resources() {
 
       <section className="tool-section" aria-labelledby="tool-reading">
         <div className="tool-head">
-          <span className="num">05</span>
           <h2 id="tool-reading">{t.resources.readingList}</h2>
           <p>{t.resources.readingListIntro}</p>
         </div>
         <div className="tool-body">
           {readingList.length ? (
             <div className="row-list">
-              {readingList.map((entry, index) => (
+              {readingList.map((entry) => (
                 <Link key={entry.slug} className="index-row index-row--compact" to={`/biblioteca/${entry.slug}`}>
-                  <span className="row-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                   <span className="row-meta">{t.libraryKinds[entry.libraryKind]}</span>
                   <strong style={{ fontFamily: 'var(--serif)', fontWeight: 400, fontSize: 22, color: 'var(--ivory)' }}>{entry.title[locale]}</strong>
                   <ArrowUpRight className="row-arrow" size={17} aria-hidden="true" />

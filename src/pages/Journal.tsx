@@ -41,10 +41,9 @@ export default function Journal() {
 
       {filtered.length ? (
         <div className="row-list">
-          {filtered.map((piece, index) => (
+          {filtered.map((piece) => (
             <IndexRow
               key={piece.slug}
-              index={index + 1}
               meta={`${t.formats[piece.format]} — ${piece.categories.map((key) => t.categories[key]).join(' · ')}`}
               title={piece.title[locale]}
               summary={piece.summary[locale]}

@@ -110,10 +110,9 @@ export default function Explore() {
 
       {results.length ? (
         <div className="row-list">
-          {results.map((entry, index) => (
+          {results.map((entry) => (
             <IndexRow
               key={`${entry.kind}-${entry.slug}`}
-              index={index + 1}
               meta={metaFor(entry)}
               title={entry.title[locale]}
               summary={entry.summary[locale]}

@@ -66,10 +66,9 @@ export default function Reflections() {
 
       {filtered.length ? (
         <div className="row-list">
-          {filtered.map((entry, index) => (
+          {filtered.map((entry) => (
             <IndexRow
               key={entry.slug}
-              index={index + 1}
               meta={entry.categories.map((key) => t.categories[key]).join(' · ')}
               title={entry.title[locale]}
               summary={entry.summary[locale]}
