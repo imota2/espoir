@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Heart, Pencil, Trash2 } from 'lucide-react';
+import { Heart, Pencil, Trash2 } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { useMeta } from '../hooks/useMeta';
 import { formatDate, wordCount } from '../lib/format';
 import { useDiary } from '../state/DiaryContext';
 import { useFeedback } from '../state/FeedbackContext';
-import { ConfirmDialog, EmptyState, StatusLine } from '../components/Ui';
+import { Breadcrumbs, ConfirmDialog, EmptyState, StatusLine } from '../components/Ui';
 
 export default function DiaryEntryPage() {
   const { id = '' } = useParams();
@@ -35,7 +35,13 @@ export default function DiaryEntryPage() {
 
   return (
     <main className="inner-page diary-entry-view">
-      <Link className="link-arrow" to="/diario"><ArrowLeft size={15} aria-hidden="true" /> {t.diary.viewEntry}</Link>
+      <Breadcrumbs
+        items={[
+          { to: '/', label: t.nav.home },
+          { to: '/diario', label: t.nav.diary },
+          { label: entry.title || t.common.untitled },
+        ]}
+      />
       <span className="eyebrow" style={{ display: 'block', marginTop: 48 }}>
         {t.diaryCategories[entry.category]} · {formatDate(entry.entryDate, locale)}
       </span>

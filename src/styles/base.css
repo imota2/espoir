@@ -70,8 +70,8 @@ img {
 }
 
 :focus-visible {
-  outline: 1px solid var(--accent);
-  outline-offset: 4px;
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .skip-link {
@@ -80,10 +80,12 @@ img {
   left: var(--gutter);
   z-index: 200;
   padding: 10px 16px;
+  border: 0;
   background: var(--ivory);
   color: var(--ink);
   font-family: var(--mono);
   font-size: var(--t-xs);
+  cursor: pointer;
 }
 
 .skip-link:focus {
@@ -99,9 +101,6 @@ img {
 
 .page-shell {
   flex: 1;
-}
-
-.page-shell {
   min-height: 50vh;
 }
 

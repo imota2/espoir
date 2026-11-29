@@ -2,6 +2,9 @@ import type { CategoryKey, DiaryCategoryKey, FormatKey, LibraryKindKey } from '.
 
 const pt = {
   nav: {
+    home: 'Início',
+    primary: 'Navegação principal',
+    breadcrumb: 'Caminho de navegação',
     explore: 'Explorar',
     reflections: 'Reflexões',
     journal: 'Journal',
@@ -163,6 +166,20 @@ const pt = {
     startLibrary: 'Consultar a biblioteca',
     noteLabel: 'NOTA IMPORTANTE',
     note: 'O espoir é um projeto independente de conteúdo e reflexão. Não é clínica, consultório ou serviço de emergência, e não oferece diagnóstico, tratamento ou acompanhamento psicológico.',
+    departmentsLabel: 'DEPARTAMENTOS',
+    departmentsTitle: 'Um percurso pelas áreas do espoir.',
+    departmentReflectionsHint: 'Textos breves sobre o que permanece.',
+    departmentJournalHint: 'Ensaios, notas e análises autorais.',
+    departmentLibraryHint: 'Conceitos, autores, obras e referências.',
+    departmentResourcesHint: 'Perguntas e exercícios para escrever.',
+    discoveryLabel: 'DESCOBERTAS',
+    discoveryTitle: 'Encontre um fio para seguir.',
+    discoveryText: 'Pesquise por tema, palavra ou categoria em todo o acervo publicado.',
+    discoveryLink: 'Abrir a busca global',
+    communityLabel: 'COMUNIDADE',
+    communityTitle: 'Um lugar para partilhar, quando estiver pronto.',
+    communityText: 'A comunidade do espoir está em preparação. Quando abrir, será possível publicar, comentar e encontrar outras pessoas com regras claras de convivência e moderação.',
+    communityStatus: 'Em preparação',
   },
   explore: {
     label: 'ÍNDICE GERAL',
@@ -391,6 +408,9 @@ export type Dictionary = {
 
 const fr: Dictionary = {
   nav: {
+    home: 'Accueil',
+    primary: 'Navigation principale',
+    breadcrumb: 'Fil d’Ariane',
     explore: 'Explorer',
     reflections: 'Réflexions',
     journal: 'Journal',
@@ -552,6 +572,20 @@ const fr: Dictionary = {
     startLibrary: 'Consulter la bibliothèque',
     noteLabel: 'NOTE IMPORTANTE',
     note: 'espoir est un projet indépendant de contenu et de réflexion. Ce n’est ni une clinique, ni un cabinet, ni un service d’urgence. Il n’offre ni diagnostic, ni traitement, ni accompagnement psychologique.',
+    departmentsLabel: 'DÉPARTEMENTS',
+    departmentsTitle: 'Un parcours à travers les domaines d’espoir.',
+    departmentReflectionsHint: 'Des textes brefs sur ce qui demeure.',
+    departmentJournalHint: 'Essais, notes et analyses.',
+    departmentLibraryHint: 'Concepts, auteurs, œuvres et références.',
+    departmentResourcesHint: 'Questions et exercices d’écriture.',
+    discoveryLabel: 'DÉCOUVERTES',
+    discoveryTitle: 'Trouvez un fil à suivre.',
+    discoveryText: 'Cherchez par thème, mot ou catégorie dans tout le fonds publié.',
+    discoveryLink: 'Ouvrir la recherche globale',
+    communityLabel: 'COMMUNAUTÉ',
+    communityTitle: 'Un lieu pour partager, quand il sera prêt.',
+    communityText: 'La communauté d’espoir est en préparation. À son ouverture, il sera possible de publier, commenter et rencontrer d’autres personnes avec des règles claires de convivialité et de modération.',
+    communityStatus: 'En préparation',
   },
   explore: {
     label: 'INDEX GÉNÉRAL',

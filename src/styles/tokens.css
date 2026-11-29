@@ -11,11 +11,14 @@
   --line-strong: #3c4446;
 
   --ivory: #e9e5dc;
+  --ivory-hover: #f4f0e8;
   --text: #d2d0c9;
   --muted: #9ba2a2;
-  --faint: #6f7779;
+  --faint: #858d8f;
   --accent: #a7b8ae;
   --accent-dim: rgba(167, 184, 174, 0.12);
+  --danger: #d2a1a1;
+  --danger-strong: #a87171;
 
   --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --sans: 'DM Sans', Arial, sans-serif;
@@ -45,6 +48,8 @@
   --gutter: clamp(20px, 6vw, 88px);
   --content: 1440px;
   --measure: 68ch;
+  --rule: 1px solid var(--line);
+  --touch: 44px;
   --radius: 2px;
   --header-h: 78px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);

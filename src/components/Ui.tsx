@@ -16,6 +16,22 @@ export function PageHead({ label, title, lead, children }: { label: string; titl
   );
 }
 
+export function Breadcrumbs({ items }: { items: Array<{ to?: string; label: string }> }) {
+  const { t } = useI18n();
+  return (
+    <nav className="breadcrumbs" aria-label={t.nav.breadcrumb}>
+      <ol>
+        {items.map((item, index) => (
+          <li key={`${item.label}-${index}`}>
+            {item.to ? <Link to={item.to}>{item.label}</Link> : <span aria-current="page">{item.label}</span>}
+            {index < items.length - 1 ? <span aria-hidden="true">/</span> : null}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
 export function SectionHead({ label, title, action }: { label: string; title: string; action?: ReactNode }) {
   return (
     <div className="section-head">
@@ -37,7 +53,7 @@ export function EmptyState({ title, text, children }: { title: string; text: str
 
 export function StatusLine({ message, tone }: { message: string; tone?: 'ok' | 'error' }) {
   return (
-    <p className={`status-line${tone === 'error' ? ' is-error' : ''}`}>
+    <p className={`status-line${tone === 'error' ? ' is-error' : ''}`} role="status" aria-live="polite">
       {message ? <span className="dot" aria-hidden="true" /> : null}
       {message}
     </p>
@@ -150,17 +166,43 @@ export function ConfirmDialog({
   onCancel: () => void;
 }) {
   const { t } = useI18n();
+  const cancelRef = useRef<HTMLButtonElement>(null);
   const confirmRef = useRef<HTMLButtonElement>(null);
+  const callbacks = useRef({ onCancel, onConfirm });
+  callbacks.current = { onCancel, onConfirm };
 
   useEffect(() => {
     if (!open) return;
-    confirmRef.current?.focus();
+    const previous = document.activeElement as HTMLElement | null;
+    cancelRef.current?.focus();
+
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onCancel();
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        callbacks.current.onCancel();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const focusable = [cancelRef.current, confirmRef.current]
+        .filter((element): element is HTMLButtonElement => Boolean(element && !element.disabled));
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     };
+
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [open, onCancel]);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      previous?.focus();
+    };
+  }, [open]);
 
   if (!open) return null;
 
@@ -170,7 +212,7 @@ export function ConfirmDialog({
         <h2 id="dialog-title">{title}</h2>
         <p id="dialog-message">{message}</p>
         <div className="form-actions">
-          <button type="button" className="btn btn--small" onClick={onCancel} disabled={busy}>{t.common.cancel}</button>
+          <button ref={cancelRef} type="button" className="btn btn--small" onClick={onCancel} disabled={busy}>{t.common.cancel}</button>
           <button ref={confirmRef} type="button" className="btn btn--small btn--danger" onClick={onConfirm} disabled={busy}>
             {busy ? t.common.loading : confirmLabel}
           </button>

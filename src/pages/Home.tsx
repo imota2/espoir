@@ -19,6 +19,13 @@ export default function Home() {
     libraryEntries.find((entry) => entry.featured) ?? libraryEntries[0],
   ];
 
+  const departments = [
+    { to: '/reflexoes', label: t.nav.reflections, hint: t.home.departmentReflectionsHint },
+    { to: '/journal', label: t.nav.journal, hint: t.home.departmentJournalHint },
+    { to: '/biblioteca', label: t.nav.library, hint: t.home.departmentLibraryHint },
+    { to: '/recursos', label: t.nav.resources, hint: t.home.departmentResourcesHint },
+  ];
+
   return (
     <main>
       <section className="hero" aria-labelledby="hero-title">
@@ -54,6 +61,22 @@ export default function Home() {
           </Link>
         </div>
         <span className="intro-mark" aria-hidden="true">{t.home.introMark}</span>
+      </section>
+
+      <section className="departments" aria-labelledby="departments-title">
+        <div className="section-head">
+          <h2 id="departments-title">{t.home.departmentsTitle}</h2>
+          <span className="eyebrow">{t.home.departmentsLabel}</span>
+        </div>
+        <div className="department-grid">
+          {departments.map((department) => (
+            <Link key={department.to} to={department.to} className="department">
+              <strong>{department.label}</strong>
+              <span>{department.hint}</span>
+              <ArrowUpRight size={15} aria-hidden="true" />
+            </Link>
+          ))}
+        </div>
       </section>
 
       <section className="selection" aria-labelledby="selection-title">
@@ -99,6 +122,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="discovery" aria-labelledby="discovery-title">
+        <div className="discovery-inner">
+          <div>
+            <span className="eyebrow">{t.home.discoveryLabel}</span>
+            <h2 id="discovery-title">{t.home.discoveryTitle}</h2>
+          </div>
+          <div>
+            <p>{t.home.discoveryText}</p>
+            <Link className="link-arrow" to="/explorar">
+              {t.home.discoveryLink} <ArrowRight size={15} aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="principles" aria-labelledby="principles-title">
         <div className="section-head">
           <h2 id="principles-title">{t.home.principlesTitle}</h2>
@@ -136,6 +174,19 @@ export default function Home() {
             <strong>{t.home.startLibrary}</strong>
             <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
+        </div>
+      </section>
+
+      <section className="community" aria-labelledby="community-title">
+        <div className="community-inner">
+          <div>
+            <span className="eyebrow">{t.home.communityLabel}</span>
+            <h2 id="community-title">{t.home.communityTitle}</h2>
+          </div>
+          <div>
+            <p>{t.home.communityText}</p>
+            <span className="community-status">{t.home.communityStatus}</span>
+          </div>
         </div>
       </section>
 

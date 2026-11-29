@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && npm run sync:docs",
     "typecheck": "tsc -b --pretty false",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "sync:docs": "node scripts/sync-docs.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",

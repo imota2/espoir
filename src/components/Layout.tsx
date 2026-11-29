@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useI18n } from '../i18n';
 import { usePreferences } from '../state/PreferencesContext';
@@ -10,6 +10,7 @@ export default function Layout({ routeKey, children }: { routeKey: string; child
   const { t } = useI18n();
   const { focusMode } = usePreferences();
   const reduceMotion = useReducedMotion();
+  const contentRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     document.body.classList.toggle('focus-mode', focusMode);
@@ -18,13 +19,24 @@ export default function Layout({ routeKey, children }: { routeKey: string; child
 
   return (
     <div className="app-shell">
-      <a className="skip-link" href="#conteudo">{t.nav.skip}</a>
+      <button
+        type="button"
+        className="skip-link"
+        onClick={() => {
+          contentRef.current?.focus();
+          contentRef.current?.scrollIntoView({ block: 'start' });
+        }}
+      >
+        {t.nav.skip}
+      </button>
       <SiteHeader />
       <AnimatePresence mode="wait" initial={false}>
         <motion.div
           id="conteudo"
+          ref={contentRef}
           key={routeKey}
           className="page-shell"
+          tabIndex={-1}
           initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}

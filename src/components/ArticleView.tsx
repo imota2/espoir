@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { BookOpen, Eye, EyeOff } from 'lucide-react';
 import type { EditorialEntry } from '../content/types';
@@ -20,6 +21,8 @@ export default function ArticleView({ entry, relatedHeading, readingHint }: Prop
   const { focusMode, setFocusMode } = usePreferences();
   const [progress, setProgress] = useState(0);
   const articleRef = useRef<HTMLElement>(null);
+  const blockRefs = useRef<Array<HTMLHeadingElement | null>>([]);
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     const update = () => {
@@ -92,7 +95,15 @@ export default function ArticleView({ entry, relatedHeading, readingHint }: Prop
           <div className="article-body">
             {blocks.map((block, index) => {
               if (block.type === 'h2') {
-                return <h2 key={index} id={`bloco-${index}`}>{block.text[locale]}</h2>;
+                return (
+                  <h2
+                    key={index}
+                    ref={(element) => { blockRefs.current[index] = element; }}
+                    tabIndex={-1}
+                  >
+                    {block.text[locale]}
+                  </h2>
+                );
               }
               if (block.type === 'note') {
                 return <p key={index} className="note">{block.text[locale]}</p>;
@@ -135,7 +146,18 @@ export default function ArticleView({ entry, relatedHeading, readingHint }: Prop
             <ol>
               {headings.map((heading) => (
                 <li key={heading.index}>
-                  <a href={`#bloco-${heading.index}`}>{heading.text}</a>
+                  <button
+                    type="button"
+                    className="toc-link"
+                    onClick={() => {
+                      const target = blockRefs.current[heading.index];
+                      if (!target) return;
+                      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+                      target.focus({ preventScroll: true });
+                    }}
+                  >
+                    {heading.text}
+                  </button>
                 </li>
               ))}
             </ol>

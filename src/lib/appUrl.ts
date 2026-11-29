@@ -1,14 +1,14 @@
-/** GitHub Pages serves the app from a subpath, so client-side routes live inside the hash. */
-const GITHUB_PAGES_HOST = /(^|\.)github\.io$/;
-
-function isHashRouting(): boolean {
-  return typeof window !== 'undefined' && GITHUB_PAGES_HOST.test(window.location.hostname);
-}
-
-/** Builds a route URL that works both in local dev (BrowserRouter-style path) and on GitHub Pages. */
+/**
+ * The app always runs with HashRouter, including during local development.
+ * Auth redirect URLs therefore need the same hash shape on every host.
+ */
 export function appUrl(path: string): string {
   const route = path.startsWith('/') ? path : `/${path}`;
-  if (!isHashRouting()) return `${window.location.origin}${route}`;
-  const base = window.location.pathname.replace(/\/+$/, '');
+  if (typeof window === 'undefined') return route;
+
+  let base = window.location.pathname;
+  if (base.endsWith('/index.html')) base = base.slice(0, -'index.html'.length);
+  base = base.replace(/\/+$/, '');
+
   return `${window.location.origin}${base}/#${route}`;
 }
