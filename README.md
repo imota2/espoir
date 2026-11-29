@@ -19,6 +19,12 @@ npm run preview    # serve o build
 
 Sem variáveis de ambiente, o site funciona por completo no **modo local**: diário, favoritos, anotações e preferências ficam no `localStorage` deste navegador. Com Supabase configurado, é possível criar conta, entrar e sincronizar diário e favoritos.
 
+## GitHub Pages
+
+O build usa caminhos relativos e rotas dentro do hash, então funciona em um subcaminho como `https://imota2.github.io/espoir/`.
+
+Para publicar, gere o build com `npm run build`, copie `dist/` para `docs/` e configure **Settings → Pages → Build and deployment** para usar a branch `main`, pasta `/docs`. As rotas internas ficam em `https://imota2.github.io/espoir/#/conta`, `/#/diario` etc.
+
 ## Estrutura
 
 ```
@@ -32,6 +38,7 @@ src/
   styles/         tokens, base, componentes e páginas
 supabase/schema.sql   tabelas, índices e políticas RLS
 public/               favicon e imagem Open Graph
+docs/                 build publicado no GitHub Pages (copiado de dist/)
 ```
 
 ### Rotas

@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { Session, User } from '@supabase/supabase-js';
+import { appUrl } from '../lib/appUrl';
 import { disableGoogleAutoSelect } from '../lib/googleGis';
 import { supabase, supabaseConfigured } from '../lib/supabase';
 
@@ -114,7 +115,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const recover = useCallback(
     async (email: string) => {
       const { error } = await requireClient().auth.resetPasswordForEmail(email, {
-        redirectTo: `${window.location.origin}/conta`,
+        redirectTo: appUrl('/conta'),
       });
       if (error) throw error;
     },

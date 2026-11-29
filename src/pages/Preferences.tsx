@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Download, Info, LogOut, Trash2 } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { useMeta } from '../hooks/useMeta';
@@ -20,6 +20,7 @@ export default function Preferences() {
   const { focusMode, setFocusMode, clearFavorites, clearNotes } = usePreferences();
   const { notify } = useFeedback();
   const navigate = useNavigate();
+  const location = useLocation();
   useMeta(t.account.label, t.account.lead);
 
   const [tab, setTab] = useState<Tab>('signIn');
@@ -31,18 +32,15 @@ export default function Preferences() {
   const [confirmOpen, setConfirmOpen] = useState(false);
 
   useEffect(() => {
-    const query = window.location.search.replace(/^\?/, '');
-    const hash = window.location.hash.replace(/^#/, '');
-    const params = new URLSearchParams(`${query}&${hash}`);
+    const params = new URLSearchParams(`${location.search.replace(/^\?/, '')}&${location.hash.replace(/^#/, '')}`);
     const description = params.get('error_description') || params.get('error');
     if (description) {
       setError(description);
-      window.history.replaceState(null, '', window.location.pathname);
+      navigate(location.pathname, { replace: true });
     }
-  }, []);
+  }, [location.hash, location.pathname, location.search, navigate]);
 
   const handleGoogleSuccess = useCallback(() => {
-    window.history.replaceState(null, '', window.location.pathname);
     navigate('/conta', { replace: true });
     notify(t.account.syncOn, 'success');
   }, [navigate, notify, t.account.syncOn]);

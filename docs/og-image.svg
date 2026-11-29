@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d0e10"/>
+  <line x1="80" y1="80" x2="1120" y2="80" stroke="#34383a" stroke-width="1"/>
+  <text x="80" y="132" fill="#9aaba9" font-family="monospace" font-size="18" letter-spacing="5">UN ESPACE INDÉPENDANT DE RÉFLEXION</text>
+  <text x="80" y="330" fill="#e9e5dc" font-family="Georgia,serif" font-size="94">Ce que l'on ne dit pas</text>
+  <text x="80" y="430" fill="#e9e5dc" font-family="Georgia,serif" font-style="italic" font-size="94">habite aussi en nous.</text>
+  <line x1="80" y1="500" x2="1120" y2="500" stroke="#34383a" stroke-width="1"/>
+  <text x="80" y="552" fill="#9aaba9" font-family="Georgia,serif" font-style="italic" font-size="38">espoir.</text>
+  <text x="1010" y="552" fill="#6f7679" font-family="monospace" font-size="20">PT / FR</text>
+</svg>
