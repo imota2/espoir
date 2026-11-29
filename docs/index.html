@@ -13,6 +13,25 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="canonical" href="https://imota2.github.io/espoir/" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <script>
+      (function () {
+        var version = '20261129b';
+        var url = new URL(window.location.href);
+        if (url.searchParams.get('v') !== version) {
+          url.searchParams.set('v', version);
+          window.location.replace(url.toString());
+          return;
+        }
+        window.setTimeout(function () {
+          var root = document.getElementById('root');
+          if (root && !root.childElementCount && url.searchParams.get('retry') !== '1') {
+            url.searchParams.set('retry', '1');
+            window.location.replace(url.toString());
+          }
+        }, 2500);
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
