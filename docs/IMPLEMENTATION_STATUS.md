@@ -3,7 +3,7 @@
 **Atualizado em:** 2026-11-29  
 **Commit base:** `ebc27a7`  
 **Regra:** este arquivo é a fonte da verdade sobre o que está realmente implementado. Não marcar como concluído sem evidência.  
-**Estado da Fase 1:** concluída localmente; publicação no GitHub Pages pendente de credencial.
+**Estado da Fase 1:** concluída e publicada em 2026-11-29; commit publicado `b3c5d0b`.
 
 ---
 
@@ -12,7 +12,7 @@
 | Fase | Estado | Conclusão |
 | --- | --- | --- |
 | 0 — Auditoria | ✅ Concluída | 2026-11-29 |
-| 1 — Fundação | ✅ Concluída localmente | 2026-11-29 |
+| 1 — Fundação | ✅ Concluída e publicada | 2026-11-29 |
 | 2 — Conteúdo e descoberta | ⬜ Não iniciada | depende da Fase 1 |
 | 3 — Contas e espaço pessoal | ⬜ Não iniciada | depende da Fase 1/2 |
 | 4 — Comunidade | ⬜ Não iniciada | depende da Fase 3 |
@@ -64,7 +64,7 @@
 - [x] Verificação em navegador (desktop + 390 px) registrada.
 - [x] Documentação final atualizada.
 - [x] Commit local criado.
-- [ ] Push, rebuild do Pages e validação pública (dependem de PAT válido).
+- [x] Push para `main`, rebuild do Pages e validação pública.
 
 ### Evidências de verificação
 
@@ -91,13 +91,20 @@ npm run typecheck && npm test && npm run build
 - Números decorativos: nenhum `0[1-9]` no texto visível e nenhuma regra CSS com `decimal-leading-zero`.
 - Console do navegador: 0 erros e 0 avisos após a navegação completa.
 
+**Publicação (GitHub Pages):**
+
+- `git push origin main`: `ebc27a7..b3c5d0b`.
+- `POST /repos/imota2/espoir/pages/builds`: HTTP `201`; último build consultado em `built`, commit `b3c5d0bbdc83a05cc6bef9dfe3f1ea4a48f775d0`, atualizado em `2026-11-29T21:14:00Z`.
+- URL validada em navegador limpo: `https://imota2.github.io/espoir/?v=20261129d`.
+- Assets publicados conferem com o build local: `index-B4LTz8qa.js` e `index-CZAdse93.css`.
+- No site publicado: sete links no header, busca global desktop/mobile, breadcrumbs, TOC sem troca de rota, “Em preparação” / “En préparation”, sem `0[1-9]`, sem overflow em 390 px e 0 erros/avisos no console.
+
 **Nota:** a verificação do diário usou uma entrada temporária apenas no `localStorage` do navegador de teste, removida ao final. Nenhum dado fictício foi introduzido no repositório.
 
 ### Pendências conhecidas da Fase 1
 
-- Push para `main`, rebuild do GitHub Pages e validação em navegador limpo em `https://imota2.github.io/espoir/?v=20261129d`.
-- `git push origin main` falhou com `could not read Username for 'https://github.com'`; não há token persistido nem CLI `gh` autenticada neste ambiente.
-- O token do GitHub precisa ser fornecido novamente; o token anterior usado em publicações anteriores deve ser revogado.
+- Nenhuma pendência de implementação ou publicação.
+- O PAT usado nesta publicação e o token anterior usado em publicações antigas devem ser revogados.
 
 ---
 
@@ -112,7 +119,7 @@ Não iniciadas por decisão de escopo. O roadmap define dependências e critéri
 | Item | Estado | Ação necessária |
 | --- | --- | --- |
 | Login Google no GitHub Pages | Bloqueado | Autorizar `https://imota2.github.io` no Google Cloud; remover origem antiga do Vercel |
-| Token do GitHub | Não persistido | TOCTOU: token usado no push deve ser revogado após uso |
+| Token do GitHub | Usado e não persistido | Revogar o PAT usado nesta publicação e o token antigo |
 
 ---
 
@@ -123,3 +130,4 @@ Não iniciadas por decisão de escopo. O roadmap define dependências e critéri
 | 2026-11-29 | Auditoria inicial e criação deste arquivo. |
 | 2026-11-29 | Fase 1 implementada, validada com typecheck/test/build e navegador; commit local criado. |
 | 2026-11-29 | Tentativa de push bloqueada por ausência de credencial do GitHub. |
+| 2026-11-29 | Push concluído, Pages rebuildado e site publicado validado em navegador limpo. |

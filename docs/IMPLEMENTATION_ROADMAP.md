@@ -172,6 +172,7 @@ A Fase 3 e a Fase 5 podem compartilhar progresso de aprendizagem, mas nenhuma da
 - [x] `appUrl()` coerente com `HashRouter`.
 - [x] Testes adicionais; typecheck/test/build; verificação em navegador.
 - [x] Atualizar documentação de estado.
+- [x] Publicar no GitHub Pages e validar URL pública.
 
 **Critérios de conclusão**
 - [x] Homepage responsiva em 390 px e desktop.
