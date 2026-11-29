@@ -6,12 +6,6 @@ O projeto é uma publicação editorial — não é clínica, consultório, serv
 
 Sem variáveis de ambiente, o site funciona por completo no **modo local**: diário, favoritos, anotações e preferências ficam no `localStorage` deste navegador. Com Supabase configurado, é possível criar conta, entrar e sincronizar diário e favoritos.
 
-## GitHub Pages
-
-O build usa caminhos relativos e rotas dentro do hash, então funciona em um subcaminho como `https://imota2.github.io/espoir/`.
-
-Para publicar, gere o build com `npm run build`, copie `dist/` para `docs/` e configure **Settings → Pages → Build and deployment** para usar a branch `main`, pasta `/docs`. As rotas internas ficam em `https://imota2.github.io/espoir/#/conta`, `/#/diario` etc.
-
 ## Estrutura
 
 ```
