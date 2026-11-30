@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useLayoutEffect, useMemo, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { reflections } from '../content/reflections';
@@ -22,12 +22,27 @@ export default function Reflections() {
   const filtered = category ? reflections.filter((entry) => entry.categories.includes(category as CategoryKey)) : reflections;
   const featured = reflections.find((entry) => entry.featured) ?? reflections[0];
 
+  const scrollToFilters = useRef(false);
+
   const setCategory = (value: string) => {
+    scrollToFilters.current = true;
     const next = new URLSearchParams(params);
     if (value) next.set('tema', value);
     else next.delete('tema');
     setParams(next, { replace: true });
   };
+
+  useLayoutEffect(() => {
+    if (!scrollToFilters.current) return;
+    scrollToFilters.current = false;
+    const band = document.querySelector('.filter-band');
+    if (!band) return;
+    const header = document.querySelector('.site-header');
+    const offset = (header?.getBoundingClientRect().height ?? 0) + 16;
+    const top = window.scrollY + band.getBoundingClientRect().top - offset;
+    const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    window.scrollTo(0, Math.max(0, Math.min(top, maxScroll)));
+  }, [category]);
 
   return (
     <main className="inner-page">

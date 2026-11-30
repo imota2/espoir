@@ -1483,6 +1483,10 @@
     font-size: 16px;
   }
 
+  .mobile-nav .header-search input {
+    font-size: 16px;
+  }
+
   .result-line {
     flex-direction: column;
     gap: 4px;

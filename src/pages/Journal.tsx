@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { journalPieces } from '../content/journal';
 import type { FormatKey } from '../content/types';
@@ -16,12 +17,27 @@ export default function Journal() {
   const format = params.get('formato') ?? '';
   const filtered = format ? journalPieces.filter((piece) => piece.format === format) : journalPieces;
 
+  const scrollToFilters = useRef(false);
+
   const setFormat = (value: string) => {
+    scrollToFilters.current = true;
     const next = new URLSearchParams(params);
     if (value) next.set('formato', value);
     else next.delete('formato');
     setParams(next, { replace: true });
   };
+
+  useLayoutEffect(() => {
+    if (!scrollToFilters.current) return;
+    scrollToFilters.current = false;
+    const band = document.querySelector('.filter-band');
+    if (!band) return;
+    const header = document.querySelector('.site-header');
+    const offset = (header?.getBoundingClientRect().height ?? 0) + 16;
+    const top = window.scrollY + band.getBoundingClientRect().top - offset;
+    const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    window.scrollTo(0, Math.max(0, Math.min(top, maxScroll)));
+  }, [format]);
 
   return (
     <main className="inner-page">
