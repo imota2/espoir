@@ -1503,14 +1503,25 @@
 
   .index-row {
     grid-template-columns: minmax(0, 1fr) 18px;
-    gap: 8px;
+    gap: 6px 8px;
     padding: var(--s-4) 0;
   }
 
-  .index-row .row-date,
-  .index-row p,
-  .index-row .row-meta {
+  .index-row .row-meta,
+  .index-row > div,
+  .index-row .row-date {
     grid-column: 1;
+  }
+
+  .index-row .row-date {
+    text-align: left;
+  }
+
+  .index-row .row-arrow {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    align-self: start;
+    margin-top: 2px;
   }
 
   .index-row p {
