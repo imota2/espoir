@@ -447,7 +447,7 @@ export const libraryEntries: LibraryEntry[] = [
       fr: 'Une fiche sur une question qui traverse l’œuvre',
     },
     summary: {
-      pt: 'Apresentação deliberadamente limitada: esta obra é difícil, e uma ficha introdutória não a substitui.',
+      pt: 'Apresentação deliberadamente limitada: esta obra é difícil, e uma ficha introdutória não substitui a obra.',
       fr: 'Présentation délibérément limitée : cette œuvre est exigeante, et une fiche introductive ne la remplace pas.',
     },
     reference: {

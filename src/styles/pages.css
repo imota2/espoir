@@ -1513,6 +1513,11 @@
     grid-column: 1;
   }
 
+  .index-row p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
   .index-row h3 {
     font-size: 22px;
   }

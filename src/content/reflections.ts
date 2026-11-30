@@ -10,7 +10,7 @@ export const reflections: Reflection[] = [
       fr: 'Sur le premier contact avec ce que nous ne savons pas encore dire',
     },
     summary: {
-      pt: 'Há um intervalo entre sentir alguma coisa e encontrar uma palavra para ela. Esta reflexão permanece nesse intervalo, sem pressa de o fechar.',
+      pt: 'Há um intervalo entre sentir alguma coisa e encontrar uma palavra para ela. Esta reflexão permanece nesse intervalo, sem pressa de encerrá-lo.',
       fr: 'Il y a un intervalle entre sentir quelque chose et trouver un mot pour cela. Cette réflexion reste dans cet intervalle, sans hâte de le refermer.',
     },
     image: 'shore',

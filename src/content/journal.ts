@@ -206,7 +206,7 @@ export const journalPieces: JournalPiece[] = [
       fr: 'Ce qui se passe lorsque nous écrivons pour revenir, non pour publier',
     },
     summary: {
-      pt: 'Uma nota sobre escrita privada: o valor de uma frase incompleta, de uma rasura e de um caderno que ninguém precisa de ler.',
+      pt: 'Uma nota sobre escrita privada: o valor de uma frase incompleta, de uma rasura e de um caderno que ninguém precisa ler.',
       fr: 'Une note sur l’écriture privée : la valeur d’une phrase inachevée, d’une rature et d’un cahier que personne n’a besoin de lire.',
     },
     image: 'pages',
@@ -400,7 +400,7 @@ export const journalPieces: JournalPiece[] = [
       fr: 'Des postures, des trajets et une mémoire qui ne demande pas de mots',
     },
     summary: {
-      pt: 'Algumas lembranças chegam como jeito de sentar ou de segurar uma xícara. Este ensaio olha para essa memória sem a traduzir de imediato.',
+      pt: 'Algumas lembranças chegam como jeito de sentar ou de segurar uma xícara. Este ensaio olha para essa memória sem traduzir isso de imediato.',
       fr: 'Certains souvenirs arrivent comme une manière de s’asseoir ou de tenir une tasse. Cet essai regarde cette mémoire sans la traduire aussitôt.',
     },
     image: 'forest',
